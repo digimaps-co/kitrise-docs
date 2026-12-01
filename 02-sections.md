@@ -38,6 +38,8 @@ A campaign intro with a large image panel and a product list beside it.
 - Blocks: Product (up to 4)
 - Key settings: Layout, Button link, Sale badge style, Show compare-at price
 
+**Dark gradient behind text** (on by default) adds a dark gradient behind the campaign text so it stays readable on bright images.
+
 ## Collection list
 
 A set of collection cards chosen by the merchant.

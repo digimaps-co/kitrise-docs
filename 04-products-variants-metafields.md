@@ -42,9 +42,11 @@ Blocks Product features, Complete the kit, Text note and Collapsible information
 
 ### Kit specs and Studio link blocks
 
-**Kit specs** shows a short grid of facts about the kit under a **Heading** (default "Kit specs"). Each of the four tiles has a **Label** and a **Value**. A tile with no value is not shown, and when all four values are empty the block shows nothing on the storefront (the theme editor shows a hint). The default product template includes a Kit specs block after Product features. It is filled with sample text (Fabric, Fit, Print and Team sizes). Replace it with your own details or remove the block.
+**Kit specs** shows a short grid of facts about the kit under a **Heading** (default "Kit specs"). Each of the four tiles has a **Label** and a **Value**. A tile with no value is not shown, and when all four values are empty the block shows nothing on the storefront (the theme editor shows a hint). The default product template includes a Kit specs block after Product features. Its four values are connected to product metafields (`custom.kit_fabric`, `custom.kit_fit`, `custom.kit_print`, `custom.kit_sizes`), so each product shows its own details and products without these metafields show no Kit specs. Create the metafield definitions under Settings > Custom data > Products and fill them per product, or type your own values instead.
 
 Important: the values you type into a Kit specs block are block settings, so they are shown on every product that uses the same product template. If some of your products are not kits, give them a separate product template without the block, or connect each **Value** to a product metafield. In the theme editor, select the connect icon next to **Value** and choose the metafield. A tile then shows that product's own value, and shows nothing for a product where the metafield is empty. The help text in the block reads: "Connect a value to a product metafield to fill it per product."
+
+**Visibility** limits where the block appears: **All products and collections** (default) or **Selected collections only**. With **Selected collections only**, pick the collections in **Show for collections**; the block then shows only on products in those collections, and it is hidden when no collection is selected.
 
 **Studio link** adds a link at its place in the block order. **Link text** defaults to "Personalize in the Studio", and **Link** is where it leads, for example the page that holds your Studio. The link shows on the storefront once both **Link text** and **Link** are set. On products that use the jersey template, an empty **Link** shows a hint in the theme editor so the block is easy to find. Add one Studio link block to the template of each product type that needs it.
 
@@ -71,7 +73,7 @@ Notes on how order works:
 
 - A Quantity selector placed directly before Buy buttons sits inside the product form. In any other position it still works and is linked to the form.
 - A Complete the kit group set to **Below the buy buttons** always prints right after the Buy buttons block, whatever its place in the list. Only **Custom block position** follows the block order.
-- **Product details placement** (section setting, shown when Gallery position is Left or Right) can move Description, Product features, Kit specs, Studio link, Text note and Collapsible information to **Below the product images** on desktop. Only blocks placed after the last purchase block (Variant picker, Quantity selector, Buy buttons) move. On mobile they follow the buying options.
+- **Product details placement** (section setting, shown when Gallery position is Left or Right) can move Description, Product features, Kit specs, Studio link, Text note and Collapsible information to **Below the product images** on desktop. **Below the product images** is the default. Only blocks placed after the last purchase block (Variant picker, Quantity selector, Buy buttons) move. On mobile they follow the buying options.
 
 ### Section settings
 
