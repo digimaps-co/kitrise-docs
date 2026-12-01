@@ -12,11 +12,11 @@ Theme settings > **Colors**
 
 | Setting | Default | Notes |
 | --- | --- | --- |
-| Text | #000000 | Main text color. |
-| Background | #fafaf9 | Page background. |
+| Text | #171918 | Main text color. |
+| Background | #f8f8f5 | Page background. |
 | Secondary background | #f3f3f3 | Used for alternate surfaces. |
-| Secondary background text | #000000 | Text on the secondary background. |
-| Accent | #121212 | Accent surfaces and solid elements. |
+| Secondary background text | #171918 | Text on the secondary background. |
+| Accent | #bf342b | Accent surfaces and solid elements. |
 | Accent text | #ffffff | Text and icons on the accent color and on solid buttons. |
 
 These values are written as CSS variables by `snippets/css-variables.liquid` and used across the theme.
@@ -118,6 +118,7 @@ Theme settings > **Typography**
 | Heading font | Shopify font picker, Barlow Condensed Bold | Font picker for headings. |
 | Heading size | 100 | Percent scale on all heading sizes. |
 | Heading case (`heading_case`) | Uppercase | **Uppercase** or **As typed**. Uppercase sets theme headings in capitals. As typed shows them as you wrote them. |
+| Show section eyebrow numbers (`number_eyebrows`) | Off | Adds a running number (01, 02 and so on) before the small label above each section heading on the page. |
 
 Notes:
 
@@ -133,10 +134,10 @@ Buttons, inputs, cards, media and badges take their corner radius from these set
 
 | Setting | Range | Default | Used for |
 | --- | --- | --- | --- |
-| Global corner radius (`corner_radius`) | 0 to 24 px | 8 | The single radius used when **Apply global radius** is on. |
-| Apply global radius (`use_global_corner_radius`) | On or off | Off | When on, one global radius slider is shown and it replaces the five radius settings below. When off, the five component sliders below are shown instead. |
+| Global corner radius (`corner_radius`) | 0 to 24 px | 8 | The single radius used when **Use global corner radius** is on. |
+| Use global corner radius (`use_global_corner_radius`) | On or off | Off | When on, one global radius slider is shown and it replaces the five radius settings below. When off, the five component sliders below are shown instead. |
 | Button corner radius (`button_radius`) | 0 to 24 px | 2 | Buttons. |
-| Button border thickness (`button_border_thickness`) | 0 to 4 px | 1 | Button borders. Not affected by Apply global radius. |
+| Button border thickness (`button_border_thickness`) | 0 to 4 px | 1 | Button borders. Not affected by Use global corner radius. |
 | Input corner radius (`input_radius`) | 0 to 24 px | 2 | Form fields. |
 | Card corner radius (`card_radius`) | 0 to 24 px | 2 | Cards. |
 | Media corner radius (`media_radius`) | 0 to 24 px | 2 | Images and other media. |
@@ -146,7 +147,7 @@ A radius of 0 gives square corners.
 
 Some sections have their own radius setting that takes precedence over the theme setting when you turn the theme link off:
 
-- **Jersey customizer** and **Image comparison**: **Follow theme media radius** (`use_global_radius`, on by default) uses **Media corner radius**. Turn it off to show **Corner radius** (Jersey customizer, 0 to 24 px, default 2) or, under Show advanced settings, **Corner rounding** (Image comparison, 0 to 40 px, default 2).
+- **Jersey customizer** and **Image comparison**: **Use theme media radius** (`use_global_radius`, on by default) uses **Media corner radius**. Turn it off to show **Corner radius** (Jersey customizer, 0 to 24 px, default 2) or, under Show advanced settings, **Corner rounding** (Image comparison, 0 to 40 px, default 2).
 - **Product information** and **Featured product**: **Use global product media radius** (`use_global_media_radius`, on by default) uses **Media corner radius** for the gallery. Turn it off to show **Image corner radius** (`media_radius`, 0 to 32 px, default 16).
 
 ## Jersey print fonts

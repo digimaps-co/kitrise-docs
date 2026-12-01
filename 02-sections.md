@@ -4,7 +4,7 @@ title: Kitrise sections
 
 # Kitrise sections
 
-Kitrise by digimaps.co has 31 sections that can be added from the theme editor. Entries are in alphabetical order by name. Most sections also have a color palette setting, and many have spacing settings. These are not repeated unless they matter. The content of every section follows **Page width** in Theme settings > Layout.
+Kitrise by digimaps.co has 32 sections that can be added from the theme editor. Entries are in alphabetical order by name. Most sections also have a color palette setting, and many have spacing settings. These are not repeated unless they matter. The content of every section follows **Page width** in Theme settings > Layout.
 
 ## Announcement bar
 
@@ -106,7 +106,7 @@ A flexible section with a background image that holds theme blocks (Text, Button
 
 Color palette offers Light (default), Soft, Dark, Accent and Brand colors. **Top spacing** and **Bottom spacing** (0 to 96 px, default 40) are under the **Mobile** header. Turn on **Show advanced controls** under the **Advanced** header to set **Desktop top spacing** and **Desktop bottom spacing** (0 to 160 px, default 72).
 
-Besides Text and the layout group, the section accepts **Button** and **Image** blocks. A Text block in the **Heading** style is read as a heading by screen readers. Button has **Label**, **Link** and **Button style** (Solid, Outline, Quiet). Image has **Image**, **Image ratio** (Natural, Square, Portrait, Landscape) and **Round corners**. The section adds a **Custom section** preset and two more presets, **Rich text** (heading, text and button) and **Image with text** (image beside text and a button).
+Besides Text and the layout group, the section accepts **Button** and **Image** blocks. A Text block in the **Heading** style is read as a heading by screen readers. Button has **Label**, **Link** and **Button style** (Solid, Outline, Quiet). Image has **Image**, **Image ratio** (Natural, Square, Portrait, Landscape) and **Use rounded corners**. The section adds a **Custom section** preset and two more presets, **Rich text** (heading, text and button) and **Image with text** (image beside text and a button).
 
 ## FAQ
 
@@ -114,7 +114,7 @@ Frequently asked questions as an accordion.
 
 - Templates: Any template. Not available in the header section group.
 - Blocks: Question (up to 16)
-- Key settings: Layout, Open first answer, Link label, Color palette
+- Key settings: Layout, Show first answer open, Link label, Color palette
 
 ## Featured product
 
@@ -122,7 +122,7 @@ One product shown with its gallery and buy box, placed on any page.
 
 - Templates: Any template. Not available in header or footer section groups.
 - Blocks: App blocks, Product heading, Price, Product options and purchase (classic), Product features, Complete the kit, Description, Text note, Collapsible information, Custom Liquid
-- Key settings: Product, Gallery position, Desktop gallery, Keep details visible while scrolling
+- Key settings: Product, Gallery position, Desktop gallery, Enable sticky details
 
 Until a product is selected the section does not show on the storefront. The theme editor shows a placeholder with a sample price so you can place it. Under **Advanced**, **Show denomination card design** works as in the Product information section (see "Denomination card preview" in Products, variants and metafields).
 
@@ -142,7 +142,7 @@ An image with clickable pins that open details or a product.
 
 - Templates: Any template. Not available in header or footer section groups.
 - Blocks: Detail (up to 5)
-- Key settings: Image, Featured product, Animate pins, Open the first detail on load
+- Key settings: Image, Featured product, Enable pin animation, Show first detail open on load
 
 ## Icon benefits
 
@@ -170,7 +170,7 @@ A before and after image slider with a draggable handle.
 - Blocks: None.
 - Key settings: Before, After, Initial reveal position, Show handle instructions
 
-Under Show advanced settings, **Follow theme media radius** uses the Media corner radius from Theme settings > Shapes. Turn it off to set **Corner rounding** for this section.
+Under Show advanced settings, **Use theme media radius** uses the Media corner radius from Theme settings > Shapes. Turn it off to set **Corner rounding** for this section.
 
 ## Jersey customizer
 
@@ -178,7 +178,7 @@ A personalizer for sports jerseys: name, number or player, print color and live 
 
 - Templates: Any template. Not available in header or footer section groups.
 - Blocks: Jersey model (up to 15), Print color (up to 8), Player (up to 20), App blocks, Custom Liquid, up to 50 in total
-- Key settings: Printing pricing, Use name only, Use name and number, Use player selection, Allow squad orders
+- Key settings: Printing pricing, Allow name only, Allow name and number, Allow player selection, Allow squad orders
 
 ## Kit builder
 
@@ -189,6 +189,24 @@ Lets shoppers pick a set number of products and add them to the cart together.
 - Key settings: Products to choose, Offer note, Product card layout, Desktop product columns
 
 Sold-out products are not counted as selectable, and automatic product selection skips them. In the theme editor, a note appears when fewer than two products can be selected.
+
+## Kit hero
+
+A hero that shows the back of a jersey with a live name and number print. Visitors type their own name and number and watch the print change. The home page opens with this section.
+
+- Templates: Any template. Not available in header or footer section groups.
+- Blocks: None.
+- Key settings: Jersey product, Sample name, Sample number, Print color, Print style, Show name and number form, Primary button link
+
+Pick a product in **Jersey product**. The product must use the jersey template and have a back image, which comes from **Back image of the shirt** in Theme settings > Jersey kit. Until such a product is chosen, the section shows a placeholder image, and the theme editor adds a note that explains what is missing.
+
+**Sample name** (up to 12 characters) and **Sample number** (up to 2 characters) set the print shown before a visitor types anything. Leave them empty to use the defaults, "YOUR NAME" and "10". **Print color** and **Print style** (**Athletic**, **Classic** or **Clean**) set how the print looks. With **Show name and number form** on (the default), a **Name** and a **Number** field appear in the hero and the print updates as the visitor types. The form needs JavaScript and a jersey with a back image. Without them the sample print stays and the form is hidden.
+
+The **Content** group holds **Eyebrow**, **Heading**, **Use as the page heading** (turn it on for the first section of the page only), **Text**, **Primary button label** (default "Go to the Studio"), **Primary button link**, **Secondary link label** and **Secondary link**. When **Primary button link** is empty, the primary button opens the product page of the jersey chosen in **Jersey product**, where the full Studio is. If no jersey is chosen either, the primary button is not shown. The secondary link needs both its label and its link.
+
+The **Appearance** group holds **Color palette** (Light, Soft, Dark, Accent or Brand colors; default Dark), **Jersey position** (**Right** or **Center**), **Minimum height**, **Heading size** and **Heading size on mobile**.
+
+On the home page this section is the first one, in place of the former Image banner and full Kit builder. The theme ships it with no jersey chosen, so pick your own jersey product before you publish.
 
 ## Lifestyle showcase
 
@@ -204,7 +222,7 @@ A row of logos, as a grid or a carousel.
 
 - Templates: Any template. Not available in the header section group.
 - Blocks: Logo (up to 12)
-- Key settings: Layout, Mobile layout, Mute logos until hover or focus, Show navigation arrows
+- Key settings: Layout, Mobile layout, Enable muted logos until hover or focus, Show navigation arrows
 
 ## Media collections
 
@@ -238,14 +256,14 @@ A comparison table of selected products with feature rows.
 
 - Templates: Any template. Not available in header or footer section groups.
 - Blocks: Feature row (up to 10)
-- Key settings: Products, Offer a differences-only filter, Highlighted column, Show prices
+- Key settings: Products, Show differences-only filter, Highlighted product, Show prices
 
 ## Product information
 
 The main product template section: gallery, product info and buy box.
 
 - Templates: Only on the product template.
-- Blocks: App blocks, Product heading, Price, Vendor, SKU, Variant picker, Quantity selector, Buy buttons, Product options and purchase (classic), Product features, Complete the kit, Description, Text note, Collapsible information, Custom Liquid
+- Blocks: App blocks, Product heading, Price, Vendor, Product type, SKU, Variant picker, Quantity selector, Buy buttons, Product options and purchase (classic), Product features, Complete the kit, Description, Text note, Collapsible information, Kit specs, Studio link, Custom Liquid
 - Key settings: Gallery position, Desktop gallery, Show breadcrumb navigation, Show compact sticky cart bar
 
 Add Collapsible information blocks for rows of details such as shipping and returns or materials and care.
@@ -274,7 +292,7 @@ A video section with poster, optional text and button over or below it.
 
 - Templates: Any template. Not available in header or footer section groups.
 - Blocks: None.
-- Key settings: Desktop file, Video link, Autoplay, Show play and pause button, Desktop ratio
+- Key settings: Desktop file, Video link, Enable autoplay, Show play and pause button, Desktop ratio
 
 To use a YouTube or Vimeo video, paste its address in **Video link**. A video uploaded to Shopify in **Desktop file** takes priority over the link. An external video loads only after the visitor selects play, so the page stays fast.
 
@@ -307,13 +325,20 @@ With **Image tiles**:
 - Menu items with three levels keep the mega menu.
 - The campaign tile appears beside the tiles for the menu item whose title you enter in **Navigation item for campaign**. The campaign image, text and link come from the other campaign settings in the Header section (**Campaign image**, **Campaign subheading**, **Campaign heading**, **Campaign description**, **Campaign link label**, **Campaign link**).
 
+**Enable sticky header** (on by default) keeps the header at the top of the page while the visitor scrolls.
+
+Two settings add navigation for jersey stores:
+
+- Under the **Kit bar** header, turn on **Show kit bar** (off by default) to add a second row of links under the header. Pick the links in **Kit bar menu**, which shows only when **Show kit bar** is on. The help text reads: "A second row under the header. Collection links show the collection image." The row is not shown when the chosen menu has no links. The current page is marked in the row.
+- Under the **Region and language** header, **Enable grouped store settings menu** (off by default) puts the country selector, the language selector and the color mode toggle into one settings menu on large screens. The help text reads: "Puts country, language and color mode into one settings menu on large screens." Each selector still follows its own setting (**Show country and currency selector**, **Show language selector**, and **Enable light and dark mode** in Theme settings > Color mode). The menu drawer keeps its own copies.
+
 The page the visitor is on is marked in the menu automatically. If a top-level link points to the current page, only that link is marked. Otherwise the top-level item that contains the current page is marked. There is no setting for this.
 
 ### Search results
 
 Select the **Search results** section on the search page. See [Filters (Search & Discovery)](04-products-variants-metafields.html#10-filters-search--discovery) for the filter drawer.
 
-- **Quick links menu** (under the **Quick links** header) is a menu picker. The top-level links of the chosen menu, up to 8, are shown as quick links when the visitor has not searched yet and when a search has no results. Leave it empty to hide the links.
+- **Quick links navigation** (under the **Quick links** header) is a menu picker. The top-level links of the chosen menu, up to 8, are shown as quick links when the visitor has not searched yet and when a search has no results. Leave it empty to hide the links.
 
 ### Blog article
 
@@ -325,4 +350,4 @@ Select the **Blog article** section on an article page. Besides the existing dat
 
 ### 404 page
 
-Select the **404 page** section on the 404 template. In its **Quick links** group, **Quick links menu** is a menu picker. The top-level links of the chosen menu, up to 8, appear under the search form with the label "Browse". The default is the `main-menu` menu. Leave it blank to hide the links.
+Select the **404 page** section on the 404 template. In its **Quick links** group, **Quick links navigation** is a menu picker. The top-level links of the chosen menu, up to 8, appear under the search form with the label "Browse". The default is the `main-menu` menu. Leave it blank to hide the links.

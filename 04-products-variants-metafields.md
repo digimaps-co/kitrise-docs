@@ -31,12 +31,22 @@ The product page template is `templates/product.json`. It holds two sections:
 | Product options and purchase (classic) | 1 | Older all-in-one block that combines variant picker, quantity and buy buttons. Use Variant picker, Quantity selector and Buy buttons for new setups. |
 | Product features | 1 | Up to three icon, heading and short text items. |
 | Complete the kit | 10 | Recommendation group. See section 8. |
-| Description | 1 | Product description. Settings: **Show description as an accordion**, **Heading**, **Open by default**. |
+| Description | 1 | Product description. Settings: **Show description as an accordion**, **Heading**, **Show accordion open by default**. |
 | Text note | any | A rich text note. |
-| Collapsible information | any | Accordion row. Settings: **Heading**, **Content source** (Custom text and page, Description, Selected page), **Content**, **Page content**, **Open by default**. |
+| Collapsible information | any | Accordion row. Settings: **Heading**, **Content source** (Custom text and page, Description, Selected page), **Content**, **Page content**, **Show accordion open by default**. |
+| Kit specs | 1 | Up to four tiles with a label and a value, for example fabric or fit. Settings: **Heading**, and a **Label** and **Value** for each of the four tiles. See "Kit specs and Studio link blocks" below. |
+| Studio link | 1 | A link to the jersey Studio. Settings: **Link text**, **Link**. |
 | Custom Liquid | any | Your own Liquid code. |
 
 Blocks Product features, Complete the kit, Text note and Collapsible information also have **Visibility** (All products / collections, or Selected collections only) and **Show for collections**. With Selected collections only, the block is hidden when no collection is selected. On the Buy buttons block, the same two settings control only where the size guide link shows.
+
+### Kit specs and Studio link blocks
+
+**Kit specs** shows a short grid of facts about the kit under a **Heading** (default "Kit specs"). Each of the four tiles has a **Label** and a **Value**. A tile with no value is not shown, and when all four values are empty the block shows nothing on the storefront (the theme editor shows a hint). The default product template includes a Kit specs block after Product features. It is filled with sample text (Fabric, Fit, Print and Team sizes). Replace it with your own details or remove the block.
+
+Important: the values you type into a Kit specs block are block settings, so they are shown on every product that uses the same product template. If some of your products are not kits, give them a separate product template without the block, or connect each **Value** to a product metafield. In the theme editor, select the connect icon next to **Value** and choose the metafield. A tile then shows that product's own value, and shows nothing for a product where the metafield is empty. The help text in the block reads: "Connect a value to a product metafield to fill it per product."
+
+**Studio link** adds a link at its place in the block order. **Link text** defaults to "Personalize in the Studio", and **Link** is where it leads, for example the page that holds your Studio. The link shows on the storefront once both **Link text** and **Link** are set. On products that use the jersey template, an empty **Link** shows a hint in the theme editor so the block is easy to find. Add one Studio link block to the template of each product type that needs it.
 
 ### Block order
 
@@ -53,18 +63,19 @@ The default template uses this order:
 7. Buy buttons
 8. Complete the kit group with the heading "You may also like." (Shopify complementary products)
 9. Product features
-10. Description
-11. Collapsible information: Shipping and returns (set to Selected page; it shows once you pick a page), Fit and sizing, Materials and care
+10. Kit specs (sample values, see above)
+11. Description
+12. Collapsible information: Shipping and returns (set to Selected page; it shows once you pick a page), Fit and sizing, Materials and care
 
 Notes on how order works:
 
 - A Quantity selector placed directly before Buy buttons sits inside the product form. In any other position it still works and is linked to the form.
 - A Complete the kit group set to **Below the buy buttons** always prints right after the Buy buttons block, whatever its place in the list. Only **Custom block position** follows the block order.
-- **Product details placement** (section setting, shown when Gallery position is Left or Right) can move Description, Product features, Text note and Collapsible information to **Below the product images** on desktop. Only blocks placed after the last purchase block (Variant picker, Quantity selector, Buy buttons) move. On mobile they follow the buying options.
+- **Product details placement** (section setting, shown when Gallery position is Left or Right) can move Description, Product features, Kit specs, Studio link, Text note and Collapsible information to **Below the product images** on desktop. Only blocks placed after the last purchase block (Variant picker, Quantity selector, Buy buttons) move. On mobile they follow the buying options.
 
 ### Section settings
 
-**Layout:** Gallery position (Left, Right, Above product information), Product details placement, Desktop gallery (Classic thumbnails, One image carousel, Two-column grid, First image full width, then pairs, Gentle continuous flow), Mobile gallery (One image carousel, Two image carousel, One image per row, Gentle continuous flow), Move images automatically, Flow speed (shown only when Move images automatically is on), Show denomination card design (gift cards only), Use global product image fit, Image fit, Use global product media radius, Image corner radius, Image ratio (Square, Portrait, Landscape), Keep details visible while scrolling.
+**Layout:** Gallery position (Left, Right, Above product information), Product details placement, Desktop gallery (Classic thumbnails, One image carousel, Two-column grid, First image full width, then pairs, Gentle continuous flow), Mobile gallery (One image carousel, Two image carousel, One image per row, Gentle continuous flow), Enable image autoplay, Flow speed (shown only when Enable image autoplay is on), Show denomination card design (gift cards only), Use global product image fit, Image fit, Use global product media radius, Image corner radius, Image ratio (Square, Portrait, Landscape), Enable sticky details.
 
 **Content:** Show breadcrumb navigation, Show compact sticky cart bar.
 
@@ -72,9 +83,9 @@ Notes on how order works:
 
 **Advanced:** Show advanced settings (reveals Column gap).
 
-**Move images automatically** is off by default. Turn it on and the Gentle continuous flow gallery moves by itself, at the speed set in **Flow speed**, which only shows when this is on. It has no effect on the other gallery layouts. It does not start for visitors who ask their device to reduce motion, or when the product media includes anything other than images.
+**Enable image autoplay** is off by default. Turn it on and the Gentle continuous flow gallery moves by itself, at the speed set in **Flow speed**, which only shows when this is on. It has no effect on the other gallery layouts. It does not start for visitors who ask their device to reduce motion, or when the product media includes anything other than images.
 
-Theme-wide product image look is set in Theme settings > Product media (Product media background, Product image fit, Blend product images into their background). The gallery corner radius follows **Media corner radius** in Theme settings > **Shapes** while **Use global product media radius** is on. Turn it off to set **Image corner radius** for this section only. The **Featured product** section has the same two settings and **Move images automatically**.
+Theme-wide product image look is set in Theme settings > Product media (Product media background, Product image fit, Enable image blending into background). The gallery corner radius follows **Media corner radius** in Theme settings > **Shapes** while **Use global product media radius** is on. Turn it off to set **Image corner radius** for this section only. The **Featured product** section has the same two settings and **Enable image autoplay**.
 
 ## 2. Variant images
 
@@ -226,7 +237,7 @@ Also, any product with the tag `exclude-recommendations` is always excluded. The
 
 ### Cart recommendations
 
-Theme settings > Cart recommendations has its own settings (**Show cart recommendations**, **Heading**, **Source**, **Products**, **Collection**, **Desktop layout**, **Mobile layout**, **Product photo size**, **Option spacing**). The **Source** options are the same as in Complete the kit. The recommendation cards show option values as buttons, and colors as a swatch with the color name.
+Theme settings > Cart recommendations has its own settings (**Show cart recommendations**, **Heading**, **Source**, **Products**, **Collection**, **Desktop layout**, **Mobile layout**, **Product photo size**, **Option spacing**). The **Source** options are the same as in Complete the kit, and the default is **Selected and complementary products**, which shows your selected products first. The recommendation cards show option values as buttons, and colors as a swatch with the color name.
 
 ## 9. Gift card product and recipient form
 
