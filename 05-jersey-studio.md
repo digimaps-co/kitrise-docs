@@ -84,7 +84,7 @@ Add **Player** blocks (up to 20) with **Player name**, **Shirt number** and **Sh
 
 ## Print modes in the storefront
 
-The "Make it yours" step offers up to four modes. Each can be hidden with the checkboxes **Use name only**, **Use name and number**, **Use player selection**. "No personalization" is always available.
+The "Make it yours" step offers up to four modes. Each can be hidden with the checkboxes **Allow name only**, **Allow name and number**, **Allow player selection**. "No personalization" is always available.
 
 | Mode | Fields shown | Variant used |
 | --- | --- | --- |
@@ -109,7 +109,7 @@ Use a squad order when a shopper buys shirts for a whole team. The section setti
 
 | Setting | Default | Purpose |
 | --- | --- | --- |
-| Allow squad orders (`enable_squad_order`) | On | Shows an **Order type** switch with **One shirt** and **Squad order**. |
+| Allow squad orders (`enable_squad_order`) | On | Shows an **Order type** switch with **One jersey** and **Squad order**. |
 | Maximum players per squad order (`squad_max_rows`) | 25 | Number of roster rows, 2 to 30. Shown when squad orders are on. |
 
 The switch needs JavaScript. With **Squad order** selected:
@@ -224,9 +224,9 @@ Kit lines in the cart also show the product type as a kit tag above the title (s
 
 **Content**: Subheading, Heading, Use as the page heading (use only for the main section on a page; product pages use the product title), Description, Name placeholder, Number placeholder.
 
-**Printing and pricing**: Printing pricing, Show price beside each printing option, Show jersey and printing breakdown, Use name only, Use name and number, Use player selection, the five option name and value fields, Size option name, Price note, Size guide page, Size guide link.
+**Printing and pricing**: Printing pricing, Show price beside each printing option, Show jersey and printing breakdown, Allow name only, Allow name and number, Allow player selection, the five option name and value fields, Size option name, Price note, Size guide page, Size guide link.
 
-**Appearance**: Color palette (Light, Soft, Dark, Accent, Brand colors), Preview background, Preview text color, Follow theme media radius (on by default; uses **Media corner radius** from Theme settings > **Shapes**), Corner radius (0 to 24 px, default 2, shown when Follow theme media radius is off), Print style.
+**Appearance**: Color palette (Light, Soft, Dark, Accent, Brand colors), Preview background, Preview text color, Use theme media radius (on by default; uses **Media corner radius** from Theme settings > **Shapes**), Corner radius (0 to 24 px, default 2, shown when Use theme media radius is off), Print style.
 
 **Print typography and placement**: Name and Number size and vertical adjustments, Allow enlarged preview, Top spacing, Bottom spacing.
 

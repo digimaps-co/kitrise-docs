@@ -45,7 +45,7 @@ The theme includes two page templates for this, `page.teamwear` and `page.orders
 
 ### Support fields (for theme support only)
 
-The section has a group called "Extra form fields": Ask for a website link, Ask for a screenshot link, and Hidden tag for the message. Leave these empty and off on your customer-facing contact page. They are meant for a theme support form.
+The section has a group called "Extra form fields": Show website link field, Show screenshot link field, and Hidden tag for the message. Leave these empty and off on your customer-facing contact page. They are meant for a theme support form.
 
 ### Where messages go
 
@@ -116,8 +116,8 @@ The theme has no setting for comments of its own. Comments are controlled in Sho
 
 Customers can leave a note for your team with their order.
 
-- **Theme settings > Cart > Show cart note in the drawer** turns the note on or off in the cart drawer.
-- In the **Cart** section on the cart page: **Show order note** turns the note on or off on the cart page, and **Open order note by default** opens the panel there.
+- **Theme settings > Cart > Show note in the drawer** turns the note on or off in the cart drawer.
+- In the **Cart** section on the cart page: **Show note on the cart page** turns the note on or off on the cart page, and **Show order note expanded by default** opens the panel there.
 - The note field is a collapsed "Add an order note" panel with a 5,000 character limit. The note is saved with the cart as the customer types and is stored on the order.
 
 ## Support
