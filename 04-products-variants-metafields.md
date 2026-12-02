@@ -38,7 +38,7 @@ The product page template is `templates/product.json`. It holds two sections:
 | Studio link | 1 | A link to the jersey Studio. Settings: **Link text**, **Link**. |
 | Custom Liquid | any | Your own Liquid code. |
 
-Blocks Product features, Complete the kit, Text note and Collapsible information also have **Visibility** (All products / collections, or Selected collections only) and **Show for collections**. With Selected collections only, the block is hidden when no collection is selected. On the Buy buttons block, the same two settings control only where the size guide link shows.
+Blocks Product features, Complete the kit, Text note and Collapsible information also have **Visibility** (All products / collections, or Selected collections only) and **Show for collections**. With Selected collections only, the block is hidden when no collection is selected. On the Buy buttons block, the same two settings control only where the size guide link shows. When the product has a Variant picker block and a size option with more than one value (an option named Size), the size guide link shows beside the size label instead of under the buy buttons.
 
 ### Kit specs and Studio link blocks
 

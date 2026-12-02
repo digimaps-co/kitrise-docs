@@ -79,7 +79,7 @@ Product grids with tabs, one tab per collection or hand-picked product list.
 A contact form with optional phone, topic and order number fields.
 
 - Templates: Any template. Not available in header or footer section groups.
-- Blocks: None.
+- Blocks: Extra field (label, field type Text, Number or Date, and Required). Each block adds one more field to the form, for example an organization name, a quantity or a target date.
 - Key settings: Layout, Image, Show phone field, Show inquiry topic, Show optional order number
 
 ## Countdown timer
@@ -151,7 +151,7 @@ An image with clickable pins that open details or a product.
 A short row of icon benefits, such as shipping, returns or support.
 
 - Templates: Any template. Not available in header or footer section groups.
-- Blocks: Benefit (up to 5)
+- Blocks: Benefit (up to 5). Each benefit has an icon (truck, return, shield, globe, heart, star, check, ruler or No icon), a title, text and an optional link.
 - Key settings: Layout, Heading, Color palette
 
 ## Image banner
@@ -206,7 +206,7 @@ Pick a product in **Jersey product**. The product must use the jersey template a
 
 The **Content** group holds **Eyebrow**, **Heading**, **Use as the page heading** (turn it on for the first section of the page only), **Text**, **Primary button label** (default "Go to the Studio"), **Primary button link**, **Secondary link label** and **Secondary link**. When **Primary button link** is empty, the primary button opens the product page of the jersey chosen in **Jersey product**, where the full Studio is. If no jersey is chosen either, the primary button is not shown. The secondary link needs both its label and its link.
 
-The **Appearance** group holds **Color palette** (Light, Soft, Dark, Accent or Brand colors; default Dark), **Jersey position** (**Right** or **Center**), **Minimum height**, **Heading size** and **Heading size on mobile**.
+The **Appearance** group holds **Color palette** (Light, Soft, Dark, Accent or Brand colors; default Dark), **Jersey position** (**Right** or **Center**), **Show media panel**, **Minimum height**, **Heading size** and **Heading size on mobile**. **Show media panel** (on by default) fills the jersey side with a light panel that matches a jersey photo on a light backdrop. Turn it off when the back image has a transparent background, so the jersey sits straight on the hero color.
 
 On the home page this section is the first one, in place of the former Image banner and full Kit builder. The theme ships it with no jersey chosen, so pick your own jersey product before you publish.
 
@@ -325,7 +325,7 @@ With **Image tiles**:
 - Each sub-link that points to a collection or a product shows a tile with its image and title. The image is the collection or product image. If a collection has no image of its own, the first image of its first product is used.
 - At most six tiles are shown. Further links with an image, and all links without an image (for example a page or a blog), are listed as plain text links below the tiles.
 - Menu items with three levels keep the mega menu.
-- The campaign tile appears beside the tiles for the menu item whose title you enter in **Navigation item for campaign**. The campaign image, text and link come from the other campaign settings in the Header section (**Campaign image**, **Campaign subheading**, **Campaign heading**, **Campaign description**, **Campaign link label**, **Campaign link**).
+- The campaign tile appears beside the tiles for the menu item whose title you enter in **Navigation item for campaign**. To show it under several menu items, separate their titles with commas, for example "Jerseys, Teamwear". The campaign image, text and link come from the other campaign settings in the Header section (**Campaign image**, **Campaign subheading**, **Campaign heading**, **Campaign description**, **Campaign link label**, **Campaign link**).
 
 **Enable sticky header** (on by default) keeps the header at the top of the page while the visitor scrolls.
 
