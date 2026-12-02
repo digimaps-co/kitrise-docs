@@ -41,7 +41,7 @@ The topic dropdown has four choices:
 
 ### Team and bulk order pages
 
-The theme includes two page templates for this, `page.teamwear` and `page.orders`. Both use a Contact form section with **Preselected topic** set to "A team or group order", so a visitor who wants a bulk order arrives with the right topic selected. To build your own bulk order page, add a Contact form section to a page and set **Preselected topic** the same way. Use the **Text** and **Contact details** settings to ask for products, sizes and quantities.
+The theme includes two page templates for this, `page.teamwear` and `page.orders`. Both use a Contact form section with **Preselected topic** set to "A team or group order", so a visitor who wants a bulk order arrives with the right topic selected. To build your own bulk order page, add a Contact form section to a page and set **Preselected topic** the same way. Use the **Text** and **Contact details** settings to ask for products, sizes and quantities. To collect these as separate fields, add **Extra field** blocks to the Contact form section, for example "Organization name" (Text, required), "Estimated quantity" (Number) and "Target date" (Date). Each answer arrives in the message under its label.
 
 ### Support fields (for theme support only)
 
