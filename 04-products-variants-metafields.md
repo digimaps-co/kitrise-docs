@@ -126,13 +126,13 @@ Product cards show up to **5** color dots. Theme settings > Product cards contro
 
 Dot colors come from the option swatch color when set. Otherwise the theme uses its built-in color name table (for example Forest, Olive, Ocean, Cobalt, Graphite, Clay, Burgundy, Violet, Chalk, Black, White, Grey, Navy, Red, Blue, Green, Beige, Brown, Cream, Yellow, Orange, Pink, Purple, plus common Turkish names). A name that is not in the table gets an empty white ring, so set a swatch color for custom names.
 
-### Kit tag on product cards and cart lines
+### Print-ready note on product cards, kit tag on cart lines
 
-Theme settings > **Product cards** > **Show kit label** (`card_show_kit_label`, on by default). Help text: "Shows the product type on every product and a print-ready note on jersey products."
+Theme settings > **Product cards** > **Show print-ready note** (`card_show_kit_label`, on by default). Help text: "Shows a print-ready note on jersey products."
 
-When it is on, the card of every product that has a **Product type** shows a small sewn-label tag over the product image with that type. A product that uses the `jersey` template also gets a second accent tag that reads "Print-ready", for example "Home kit" and "Print-ready". The text comes from the **Product type** field of the product in Shopify admin, so fill it with the kit kind (Home kit, Away kit, Training kit and so on). If the field is empty, no tag is shown at all, including "Print-ready". Products without a product type show no tag.
+When it is on, the card of a product that uses the `jersey` template shows a short "Print-ready" note in the price row. Other products show no note. The card does not repeat the product type: the title and the collection already say what the product is.
 
-In the cart, a kit line (a product on the `jersey` template, or a line with the hidden jersey properties) shows the product type as the same tag above the product title, without the "Print-ready" tag. This tag in the cart does not depend on **Show kit label**.
+In the cart, a kit line (a product on the `jersey` template, or a line with the hidden jersey properties) shows the product type as a small tag above the product title. The text comes from the **Product type** field of the product in Shopify admin, so fill it with the kit kind (Home kit, Away kit, Training kit and so on). This tag in the cart does not depend on **Show print-ready note**.
 
 ## 4. Sibling products (custom.sibling_products)
 
