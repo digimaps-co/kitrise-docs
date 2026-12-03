@@ -232,7 +232,7 @@ The **Related products** section sits below Product information. It loads Shopif
 
 In Theme settings > Product recommendations:
 
-- **Hide jersey customizer products** (on by default). Keeps products that use the jersey template or have the tag `custom-jersey` out of recommendations.
+- **Hide jersey customizer products** (on by default). Keeps products that use the jersey template or have the tag `custom-jersey` out of cart and complementary recommendations. Related alternatives ("You may also like") on a product page still show them, linked to their product page, so a jersey page can suggest other jerseys.
 - **Collection to exclude.** Products in this collection never appear in recommendations.
 
 Also, any product with the tag `exclude-recommendations` is always excluded. These rules apply to Complete the kit, Related products and cart recommendations.
