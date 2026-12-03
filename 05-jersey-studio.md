@@ -17,7 +17,7 @@ Jersey Studio lets a shopper pick a jersey, add a name, number or player, choose
 
 1. In Shopify admin, open the product.
 2. Set the theme template to **jersey** (`templates/product.jersey.json`).
-3. Optional: add the tag `custom-jersey` to the product. When **Hide jersey customizer products** is on (Theme settings > Product recommendations; default on), products on the `jersey` template and products with this tag are left out of cart and complementary recommendations; related alternatives on a product page still show them as links. The tag also hides a legacy "no patch" option row in the cart.
+3. Optional: add the tag `custom-jersey` to the product. When **Hide jersey customizer products** is on (Theme settings > Product recommendations; default on), products on the `jersey` template and products with this tag are left out of cart and complementary recommendations; related alternatives on a product page still show them as links. The tag also hides a legacy "no patch" option row in the cart. Products on the `jersey` template and products with this tag are treated as personalised everywhere in the theme: product cards, quick add, the Kit builder, Product kit and scene rows show a link to the product page instead of adding the shirt directly, the card shows the print-ready label, and the cart line shows the print details.
 
 Products on the `jersey` template are also detected by product cards. Where cards show quick view, these products show a **Customize** link instead, which opens the product page.
 
