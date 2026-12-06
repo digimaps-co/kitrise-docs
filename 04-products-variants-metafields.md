@@ -209,6 +209,7 @@ Settings:
 
 - **Visibility** and **Show for collections**: the first group whose collections match the product is used. A group set to All products is the fallback. Groups with an empty source are skipped. Reorder groups to change priority.
 - **Heading**
+- **Layout:** **Product carousel** (default) or **Complete the kit (jersey, shorts, socks)**. See "Kit layout" below. This setting is in the Product information section only.
 - **Source:** Selected products, Collection, Shopify complementary products, Selected + Shopify complementary.
   - Shopify complementary products uses what you set in Search & Discovery.
   - Selected + Shopify complementary keeps your selected products first, then adds the Shopify ones.
@@ -223,6 +224,27 @@ Settings:
 Only the first Complete the kit block that matches the product is shown. A block that does not match is not shown on the storefront. In the theme editor it shows the note "Not shown on this product" while it is selected. A Text note block limited to selected collections is also hidden on the storefront and shows a note in its place in the theme editor.
 
 Rules the theme always applies: sold-out products and products excluded in Theme settings > Product recommendations are skipped, duplicates are removed, and the list is capped at 12. On mobile, customers swipe one card at a time. Option values on these cards are shown as buttons, and colors as a swatch with the color name. The cards do not use dropdowns.
+
+#### Kit layout (jersey, shorts, socks)
+
+Set **Layout** to **Complete the kit (jersey, shorts, socks)** to turn the block into a kit list. It shows the current product with matching shorts and socks, a size choice for each, a kit total and one button that adds the whole kit to the cart. The **Position on product page** setting still places the block.
+
+Kit-only settings (they show when the layout is the kit list):
+
+- **Kit heading**: the title of the list. Leave it empty to use "Complete the kit".
+- **Matching shorts** and **Socks**: one product each.
+- **Studio link**: used on personalizable jerseys only. Leave it empty to use the product page for Studio products, otherwise the Jersey Studio page.
+
+Per product, you can also fill the product metafields `custom.kit_shorts` and `custom.kit_socks` (type **Product**, one product each; create the definitions under Settings > Custom data > Products). A filled metafield wins over **Matching shorts** and **Socks**, so each jersey can have its own shorts and socks. If neither the block nor the metafield gives a shorts or socks product, the block shows the normal product carousel instead.
+
+How the list works:
+
+- It has up to three rows: **This jersey** (**This item** for other products), **Matching shorts** and **Socks**. Each row shows a photo, the name with a link to the product, the price and one button per size.
+- The first row follows the size chosen in the main Variant picker. For shorts and socks, the same size is preselected when it is in stock, otherwise the first size in stock. The shopper can change the size of any row. The price and photo of the row follow the chosen size.
+- A sold-out size is disabled. A product with no size options (only the default variant) shows no size buttons.
+- The shorts or socks row is left out when the product is sold out, is the current product, needs a selling plan, has more than 100 variants, is a personalizable jersey (jersey template or tag `custom-jersey`), or is excluded from recommendations (see "Excluding products from recommendations"). When no shorts or socks row remains, the carousel is shown.
+- **Kit total** is the sum of the chosen sizes. **Add kit to bag** stays disabled until every row has an available size. One click adds one of each chosen variant to the cart, and the message "Kit added to your bag." appears under the button.
+- On a personalizable jersey, an **Add name & number** row shows a small back preview with the shopper's saved name and number and a **Personalize in Studio** link. The kit list adds the jersey without a print, so shoppers who want a name or number use that link.
 
 ### Related products section
 
