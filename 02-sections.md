@@ -4,7 +4,7 @@ title: Kitrise sections
 
 # Kitrise sections
 
-Kitrise by digimaps.co has 32 sections that can be added from the theme editor. Entries are in alphabetical order by name. Most sections also have a color palette setting, and many have spacing settings. These are not repeated unless they matter. The content of every section follows **Page width** in Theme settings > Layout.
+Kitrise by digimaps.co has 33 sections that can be added from the theme editor. Entries are in alphabetical order by name. Most sections also have a color palette setting, and many have spacing settings. These are not repeated unless they matter. The content of every section follows **Page width** in Theme settings > Layout.
 
 ## Announcement bar
 
@@ -55,7 +55,7 @@ Each card can link to a collection or to a custom link, so this section also cov
 The main product grid of the collection template, with filters, sorting and optional banner blocks.
 
 - Templates: Only on the collection template.
-- Blocks: Collection banner, Custom Liquid (1), up to 6 in total
+- Blocks: Collection banner, Kit card (1), Custom Liquid (1), up to 7 in total
 - Key settings: Filter layout, Desktop columns, Products per page, Show filters, Grid style
 
 The page opens with a title band that holds the collection title, the description (**Show description**) and the product count. The collection image sits at the right of the band. This is on by default. It is controlled by **Show image** and **Show image in heading band** (`header_image`). Turn off **Show image in heading band** to hide the image from the band. The collection needs an image for it to appear.
@@ -65,6 +65,13 @@ Under the band, **Show kit type chips** (`show_type_chips`, on by default) adds 
 **Grid style** (`grid_style`) is **Ruled** (default, cards separated by thin lines with no gap) or **Spaced** (cards separated by a gap).
 
 A Collection banner block adds a promo banner inside the grid.
+
+A **Kit card** block adds a "Build the full kit" card between the products. Only one Kit card can be added, and it shows on the first page of the collection only. It is a promo card: it shows a shirt, shorts and socks together and sends the shopper to the link you set, for example the Jersey Studio page. It does not add anything to the cart by itself.
+
+- **Position in the product list** (1 to 24, default 5): the card takes this place in the grid. When the list is shorter than the position, the card moves to the end.
+- **Desktop width**: **1 column** (default) or **2 columns**.
+- **Kit images** group: **Shirt image** and **Shirt product**, **Shorts image** and **Shorts product**, **Socks image** and **Socks product**. For each piece, choose an image or a product. An image wins over a product, and a product shows its featured image. With no image or product at all, the card shows text only.
+- **Text** group: **Subheading** (default "Kit builder"), **Heading** (default "Build the full kit"), **Text** (default "Shirt, shorts and socks in one order.") and **Button label** (default "Build your kit"). The button shows only when both **Button label** and **Button link** are filled.
 
 ## Collection tabs
 
@@ -197,8 +204,8 @@ Sold-out products are not counted as selectable, and automatic product selection
 A hero that shows the back of a jersey with a live name and number print. Visitors type their own name and number and watch the print change. The home page opens with this section.
 
 - Templates: Any template. Not available in header or footer section groups.
-- Blocks: None.
-- Key settings: Jersey product, Sample name, Sample number, Print color, Print style, Show name and number form, Primary button link
+- Blocks: Kit (up to 6)
+- Key settings: Layout, Jersey product, Sample name, Sample number, Print color, Print style, Show name and number form, Primary button link
 
 Pick a product in **Jersey product**. The product must use the jersey template and have a back image, which comes from **Back image of the shirt** in Theme settings > Jersey kit. Until such a product is chosen, the section shows a placeholder image, and the theme editor adds a note that explains what is missing.
 
@@ -206,9 +213,34 @@ Pick a product in **Jersey product**. The product must use the jersey template a
 
 The **Content** group holds **Eyebrow**, **Heading**, **Use as the page heading** (turn it on for the first section of the page only), **Text**, **Primary button label** (default "Go to the Studio"), **Primary button link**, **Secondary link label** and **Secondary link**. When **Primary button link** is empty, the primary button opens the product page of the jersey chosen in **Jersey product**, where the full Studio is. If no jersey is chosen either, the primary button is not shown. The secondary link needs both its label and its link.
 
-The **Appearance** group holds **Color palette** (Light, Soft, Dark, Accent or Brand colors; default Dark), **Jersey position** (**Right** or **Center**), **Show media panel**, **Minimum height**, **Heading size** and **Heading size on mobile**. **Show media panel** (on by default) fills the jersey side with a light panel that matches a jersey photo on a light backdrop. Turn it off when the back image has a transparent background, so the jersey sits straight on the hero color.
+The **Appearance** group holds **Layout** (**Split** or **Center stage**; default Split), **Color palette** (Light, Soft, Dark, Accent or Brand colors; default Dark), **Jersey position** (**Right** or **Center**), **Show media panel**, **Minimum height** (520 to 900 px, default 720), **Heading size** (80 to 280 px, default 168) and **Heading size on mobile** (32 to 96 px, default 52). **Show media panel** (on by default) fills the jersey side with a light panel that matches a jersey photo on a light backdrop. Turn it off when the back image has a transparent background, so the jersey sits straight on the hero color.
 
-On the home page this section is the first one, in place of the former Image banner and full Kit builder. The theme ships it with no jersey chosen, so pick your own jersey product before you publish.
+### Split layout
+
+**Split** keeps the heading beside the jersey. **Jersey position** applies to Split only. The **Text** and the primary and secondary buttons sit in a panel under the heading.
+
+### Center stage layout
+
+**Center stage** puts one large jersey in the middle of the hero, with the heading and an outline of the visitor's number behind it. Under the jersey a bar holds the name and number fields and the primary button. Under the bar, a row holds the kit switcher and the secondary link. **Jersey position** does not apply, and **Text** is not shown in this layout.
+
+Add **Kit** blocks (up to 6) to let visitors switch between jerseys. Each block is one kit and has these settings:
+
+- **Jersey product**: the jersey of this kit. It must have a back image like the main one. A kit whose jersey has no back image is left out. A block with no product uses **Jersey product** of the section.
+- **Kit name**: shown under the color dots. Leave it empty to use the product title.
+- **Print color**: **Dark ink (for light jerseys)** (default) or **Light ink (for dark jerseys)**. In Center stage with Kit blocks the print follows this setting, and the section **Print color** is not used.
+- **Color dot** group: **Dot color 1** (default #f8f8f5), **Dot color 2** (default #bf342b) and **Dot pattern** (**Diagonal split**, **Stripes**, **Side panel** or **Solid (color 1)**). Pick colors that look like the real kit.
+
+The switcher shows one round color dot per kit, and the **Kit name** of the active kit beside the dots. It appears only when two or more kits can be shown. Dots work with a click and with the arrow, Home and End keys. Switching kit changes the jersey, the kit name and the destination of the primary button.
+
+The kit that opens first is the first Kit block in the block order that has a usable jersey. Drag the blocks in the theme editor to change it. One exception: when the visitor has typed a name or number before on your store, the kit they last used opens instead, if it is one of the kits in this section. This needs **Show name and number form** to be on.
+
+With no Kit blocks, Center stage shows one jersey, taken from **Jersey product**, and uses the section **Print color**.
+
+**Primary button link** works as in Split with one difference. When it is empty, the button opens the product page of the active kit and follows the visitor's choice. When it is filled, the button always opens that link.
+
+The name and number a visitor types are remembered in their browser. The Jersey customizer, the header kit chip and the Design your kit panel use the same saved print (see "Saved name and number" in Jersey Studio).
+
+On the home page this section is the first one, in place of the former Image banner and full Kit builder. The theme ships with **Center stage** and five Kit blocks (Classic, Stripe, Vanguard, Shadow and Velocity). Pick your own jersey product in each Kit block, and delete the blocks you do not need, before you publish.
 
 ## Lifestyle showcase
 
@@ -225,6 +257,29 @@ A row of logos, as a grid or a carousel.
 - Templates: Any template. Not available in the header section group.
 - Blocks: Logo (up to 12)
 - Key settings: Layout, Mobile layout, Enable muted logos until hover or focus, Show navigation arrows
+
+## Match card
+
+A matchday card with two jerseys facing each other, a large VS between them and a countdown to kick-off.
+
+- Templates: Any template. Not available in header or footer section groups.
+- Blocks: None.
+- Key settings: Home product, Away product, Match date, Kick-off time, Time zone, Color palette
+
+The top strip shows the **Eyebrow** (default "Matchday edition") on the left and the match date on the right. The date is built from **Match date**, **Kick-off time** and **Time zone**, for example "Sat 29 May · 19:45 UTC", so it always agrees with the countdown. Type your own text in **Date label** to replace it.
+
+Each side has its own group. **Home jersey** holds **Home product** and **Home label** (default "Home"). **Away jersey** holds **Away product** and **Away label** (default "Away"). Each jersey shows the featured image of its product. Under it the card shows the product name and a **Shop home kit** or **Shop away kit** link to the product page. Without a product the side shows a placeholder jersey and no link.
+
+The **Match date and countdown** group sets the countdown:
+
+- **Match date** uses the format YYYY-MM-DD (default 2027-06-01).
+- **Kick-off time** is a 24-hour time as HH:MM (default 12:00).
+- **Time zone** is a fixed UTC offset (default UTC). It does not change for daylight saving, so pick the offset that applies on the match date.
+- **Label after kick-off** (default "Kick-off") replaces the countdown once the kick-off time has passed.
+
+The countdown shows days, hours, minutes and seconds. It appears only when both **Match date** and **Kick-off time** are filled, and it needs JavaScript. Without JavaScript the strip, jerseys, heading and text stay visible and the digits stay hidden.
+
+The **Content** group holds **Heading** (default "More than a game."), **Use as the page heading (H1)** and **Text**. Turn on **Use as the page heading (H1)** when this is the first section of the page, so the page has one H1. Otherwise the heading is an H2. **Color palette** offers **Brand colors** (default), **Light**, **Soft** and **Dark**.
 
 ## Media collections
 
@@ -335,6 +390,31 @@ Two settings add navigation for jersey stores:
 - Under the **Region and language** header, **Enable grouped store settings menu** (off by default) puts the country selector, the language selector and the color mode toggle into one settings menu on large screens. The help text reads: "Puts country, language and color mode into one settings menu on large screens." Each selector still follows its own setting (**Show country and currency selector**, **Show language selector**, and **Enable light and dark mode** in Theme settings > Color mode). The menu drawer keeps its own copies.
 
 The page the visitor is on is marked in the menu automatically. If a top-level link points to the current page, only that link is marked. Otherwise the top-level item that contains the current page is marked. There is no setting for this.
+
+#### Kit chip and Design your kit panel
+
+Both come from one header block. In the **Header** section, select Add block and choose **Kit chip and panel**. Only one can be added. Its settings are:
+
+- **Show the kit chip** (on by default).
+- **Menu item for the panel**, **Panel heading**, **Kit type 1 product** and **Kit type 1 label**, **Kit type 2 product**, **Kit type 2 label**, **Kit type 3 product**, **Kit type 3 label**, **Colour dot products** (up to 5) and **Products with a light print** (up to 10).
+
+The chip replaces the button of the featured link (**Featured navigation label** and **Featured navigation link**) with a small jersey icon and two lines, "Your kit" and "Design it". It links to the **Featured navigation link**, normally your Jersey Studio page. Both the label and the link must be filled, or no chip or featured link is shown. When a visitor has typed a name or a number in the Jersey customizer or the Kit hero, the second line shows them, for example "ROSSI · 10", and the number is also drawn inside the jersey icon. Turn off **Show the kit chip** to keep the plain featured link.
+
+The Design your kit panel is a small panel with a live jersey back view, the visitor's saved name and number, and an **Open in Studio** button. It shows in two places:
+
+- On desktop, in the dropdown of the menu item you enter in **Menu item for the panel**, for example "Jerseys". The title must match the top level menu item, and you can enter several titles separated by commas. The panel replaces the campaign tile in that dropdown. It works only for a menu item with one level of sub-links while **Two-level dropdown style** is **Image tiles**. The panel opens and closes with the dropdown, so it follows **Desktop navigation opening** (**Hover and click** or **Click only**).
+- On mobile, at the top of the menu drawer. It shows whenever **Menu item for the panel** is not empty, whatever the title. On mobile the panel (or the chip, when there is no panel) replaces the featured link.
+
+Leave **Menu item for the panel** empty to hide the panel. The panel also needs at least one kit type product. Without one nothing is shown.
+
+How the panel works:
+
+- **Panel heading** defaults to "Design your kit".
+- **Kit type 1 product**, **Kit type 2 product** and **Kit type 3 product** add up to three buttons, for example Home, Away and Training. Each button label comes from its **Kit type 1 label**, **Kit type 2 label** or **Kit type 3 label**, or from the product title when the label is empty. The first kit type that has a product is selected when the panel opens.
+- **Colour dot products** add one round dot per product, cropped from the product image. Choosing a dot or a kit type changes the jersey picture, and the **Open in Studio** button then opens that product page.
+- The jersey picture is the back image of the product, following **Back image of the shirt** in Theme settings > Jersey kit. A product without a back image shows its front image with no print on it.
+- Before the visitor types anything, the panel shows "Your name" and "10". Once a name or number is saved, it shows those on the jersey, and the kit last used in the Studio opens first if it is one of the panel products.
+- In **Products with a light print**, choose the dark jerseys. The name and number are printed light on them, and dark on every other jersey.
 
 ### Search results
 

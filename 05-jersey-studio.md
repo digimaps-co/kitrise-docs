@@ -218,6 +218,17 @@ The preview is drawn from the hidden line item properties saved when the shirt w
 
 Kit lines in the cart also show the product type as a kit tag above the title (see "Kit tag" in Products, variants and metafields).
 
+## Saved name and number
+
+When a shopper types a name or a number in the Jersey customizer (single shirt, not a squad row) or in the **Kit hero**, the theme saves them in that shopper's own browser. Nothing is sent to your store. Clearing both fields removes the saved print. Other parts of the theme read it, so the print follows the shopper around the store:
+
+- The header kit chip shows it, for example "ROSSI · 10" (see "Kit chip and Design your kit panel" in Sections).
+- The header Design your kit panel draws it on the jersey back view.
+- The **Complete the kit** list on a personalizable jersey draws it in the small back preview.
+- The **Kit hero** in Center stage opens with it and restores the kit that was used.
+
+The saved print is a preview aid only. The name and number of an order are the ones sent from the Jersey customizer (see "Line item properties").
+
 ## Section settings reference
 
 **Layout**: Layout (Preview on the left, Preview on the right, Stacked), Show product gallery below the builder. The section follows the **Page width** in Theme settings > **Layout**.
