@@ -398,7 +398,7 @@ Both come from one header block. In the **Header** section, select Add block and
 - **Show the kit chip** (on by default).
 - **Menu item for the panel**, **Panel heading**, **Kit type 1 product** and **Kit type 1 label**, **Kit type 2 product**, **Kit type 2 label**, **Kit type 3 product**, **Kit type 3 label**, **Colour dot products** (up to 5) and **Products with a light print** (up to 10).
 
-The chip replaces the button of the featured link (**Featured navigation label** and **Featured navigation link**) with a small jersey icon and two lines, "Your kit" and "Design it". It links to the **Featured navigation link**, normally your Jersey Studio page. Both the label and the link must be filled, or no chip or featured link is shown. When a visitor has typed a name or a number in the Jersey customizer or the Kit hero, the second line shows them, for example "KAYA · 10", and the number is also drawn inside the jersey icon. Turn off **Show the kit chip** to keep the plain featured link.
+The chip replaces the button of the featured link (**Featured navigation label** and **Featured navigation link**) with a small jersey icon and two lines, "Your kit" and "Design it". It links to the **Featured navigation link**, normally your Jersey Studio page. Both the label and the link must be filled, or no chip or featured link is shown. When a visitor has typed a name or a number in the Jersey customizer or the Kit hero, the second line shows them, for example "ROSSI · 10", and the number is also drawn inside the jersey icon. Turn off **Show the kit chip** to keep the plain featured link.
 
 The Design your kit panel is a small panel with a live jersey back view, the visitor's saved name and number, and an **Open in Studio** button. It shows in two places:
 
