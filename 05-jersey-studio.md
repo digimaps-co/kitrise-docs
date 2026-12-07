@@ -224,7 +224,7 @@ When a shopper types a name or a number in the Jersey customizer (single shirt, 
 
 - The header kit chip shows it, for example "ROSSI · 10" (see "Kit chip and Design your kit panel" in Sections).
 - The header Design your kit panel draws it on the jersey back view.
-- The Jersey customizer opens with it: whichever way the shopper reaches a jersey product, the name and number are filled in and the back view shows. The chip link, the panel's **Open in Studio** button and the **Kit hero** button also carry the print in the link, so it works when the browser cannot save it.
+- The Jersey customizer opens with it on the jersey it was made for: after a reload, or when the shopper comes back to that jersey, the name and number are filled in and the back view shows. Another jersey opened from a collection or from search starts plain, at its listed price. The chip link, the panel's **Open in Studio** button and the **Kit hero** button carry the print in the link, so they open the customizer with the print on any jersey, also when the browser cannot save it.
 - A shopper who then chooses **Plain** keeps Plain after a reload. A shopper who changes the name in the customizer keeps the new name.
 - In the Kit hero, pressing Enter in the name or number field opens the Studio, the same as the button.
 - The **Complete the kit** list on a personalizable jersey draws it in the small back preview.
