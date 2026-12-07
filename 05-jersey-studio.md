@@ -224,6 +224,7 @@ When a shopper types a name or a number in the Jersey customizer (single shirt, 
 
 - The header kit chip shows it, for example "ROSSI · 10" (see "Kit chip and Design your kit panel" in Sections).
 - The header Design your kit panel draws it on the jersey back view.
+- The chip link and the panel's **Open in Studio** button carry it to the Studio, which opens with the name and number filled in.
 - The **Complete the kit** list on a personalizable jersey draws it in the small back preview.
 - The **Kit hero** in Center stage opens with it and restores the kit that was used.
 
