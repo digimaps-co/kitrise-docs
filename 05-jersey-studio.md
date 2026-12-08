@@ -44,7 +44,7 @@ How it works:
 - **Printing pricing** has two choices. *Paid printing, uses product variants* (default) needs a variant for each mode. A missing variant means the mode shows as unavailable and cannot be ordered. *Printing included at no extra charge* always uses the Plain variant price for every mode.
 - If a product chosen in a Jersey model block has no Personalization option, printing is added at no extra charge for that product, even when pricing is set to paid printing. In the theme editor a setup note explains this. To charge for printing, add the option and its variants to the product.
 - Sold out variants disable the matching print option.
-- A legacy option named `Patch`, `Badge`, `Arma` or `Rozet` is supported. Only the variants whose value is "No patch", "None" and similar are used.
+- A legacy option named `Patch`, `Badge`, `Arma` or `Rozet` is supported. Only the variants whose value is "No patch", "None" and similar are used. When no variant of the product has such a value, the option is shown as a normal option.
 - Other options (for example a second color option) appear under the size step.
 
 Sizes come from the real product variants. Sizes and other option values are shown as buttons, and colors as a swatch with the color name. The steps are identified by their titles (for example "Find your fit" and "Make it yours"), not by numbers. Set **Size guide page** (a page opened in a dialog) or **Size guide link** to show a "Size guide" link in the size step.
@@ -134,6 +134,8 @@ If the product has no Size option, a size in the pasted line is ignored.
 ### Adding to the cart
 
 The squad button reads **Add your squad to bag** while the roster is empty, and "Add 12 shirts to bag" (or "Add 1 shirt to bag") once rows are filled. It sends every filled row in one request. If any row has an error, nothing is added and the rows that need attention are marked. After a successful add the roster is cleared.
+
+When a variant has a quantity rule (minimum, increment or maximum), the squad order is checked against it before anything is added. Shirts of the same variant already in the cart are counted. If the rule is not met, nothing is added and a message names the size and the rule.
 
 In the cart, the lines of one squad are listed together under a **Squad order** heading with the number of shirts, for example "12 shirts". The theme groups lines that share the same `_Jersey squad` value.
 

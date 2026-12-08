@@ -248,7 +248,9 @@ How the list works:
 
 ### Related products section
 
-The **Related products** section sits below Product information. It loads Shopify's related recommendations. Settings: **Heading**, **Maximum products** (2 to 10, default 6), **Desktop columns** (2 to 4). If Shopify returns nothing, the section hides itself and the theme does not fill it from other collections.
+The **Related products** section sits below Product information. It loads Shopify's related recommendations. Settings: **Recommendation type**, **Heading**, **Maximum products** (2 to 10, default 6), **Desktop columns** (2 to 4).
+
+**Recommendation type** is **Related products** (default) or **Complementary products**. Complementary products are the ones you pick for each product in Search & Discovery. The jersey product template ships with one section of each type, so a product on the `jersey` template shows its complementary products above "You may also like". If Shopify returns nothing, the section hides itself and the theme does not fill it from other collections.
 
 ### Excluding products from recommendations
 
