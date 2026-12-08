@@ -8,7 +8,7 @@ Kitrise by digimaps.co uses Shopify's built-in forms. Messages and signups go to
 
 ## Contact form
 
-Add the **Contact form** section to any page in the theme editor. It shows an optional subheading, heading and text, then the form. On a page, the content you write for that page in Shopify admin shows under the section text, and the page title is used as the heading when the Heading setting is empty.
+Add the **Contact form** section to any page in the theme editor. It shows an optional subheading, heading and text, then the form. On a page, the content you write for that page in Shopify admin shows under the section text, and the page title is used as the heading when the Heading setting is empty. Turn off **Show page content** when another section on the same template, such as the Page section, already shows that content. The order and teamwear page templates ship with it off for this reason.
 
 Fields that are always shown: name, email, message.
 
