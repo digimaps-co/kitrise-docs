@@ -341,7 +341,7 @@ Product recommendations on the product page.
 
 - Templates: Only on the product template.
 - Blocks: None.
-- Key settings: Heading, Maximum products, Desktop columns
+- Key settings: Recommendation type, Heading, Maximum products, Desktop columns
 
 ## Video
 
