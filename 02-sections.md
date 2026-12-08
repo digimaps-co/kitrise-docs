@@ -396,7 +396,7 @@ The page the visitor is on is marked in the menu automatically. If a top-level l
 Both come from one header block. In the **Header** section, select Add block and choose **Kit chip and panel**. Only one can be added. Its settings are:
 
 - **Show the kit chip** (on by default).
-- **Menu item for the panel**, **Panel heading**, **Kit type 1 product** and **Kit type 1 label**, **Kit type 2 product**, **Kit type 2 label**, **Kit type 3 product**, **Kit type 3 label**, **Colour dot products** (up to 5) and **Products with a light print** (up to 10).
+- **Menu item for the panel**, **Panel heading**, **Kit type 1 product** and **Kit type 1 label**, **Kit type 2 product**, **Kit type 2 label**, **Kit type 3 product**, **Kit type 3 label**, **Color dot products** (up to 5) and **Products with a light print** (up to 10).
 
 The chip replaces the button of the featured link (**Featured navigation label** and **Featured navigation link**) with a small jersey icon and two lines, "Your kit" and "Design it". It links to the **Featured navigation link**, normally your Jersey Studio page. Both the label and the link must be filled, or no chip or featured link is shown. When a visitor has typed a name or a number in the Jersey customizer or the Kit hero, the second line shows them, for example "ROSSI · 10", and the number is also drawn inside the jersey icon. When a name or number is saved, the chip link and the **Open in Studio** button of the panel open the Studio with them filled in. Turn off **Show the kit chip** to keep the plain featured link.
 
@@ -411,7 +411,7 @@ How the panel works:
 
 - **Panel heading** defaults to "Design your kit".
 - **Kit type 1 product**, **Kit type 2 product** and **Kit type 3 product** add up to three buttons, for example Home, Away and Training. Each button label comes from its **Kit type 1 label**, **Kit type 2 label** or **Kit type 3 label**, or from the product title when the label is empty. The first kit type that has a product is selected when the panel opens.
-- **Colour dot products** add one round dot per product, cropped from the product image. Choosing a dot or a kit type changes the jersey picture, and the **Open in Studio** button then opens that product page.
+- **Color dot products** add one round dot per product, cropped from the product image. Choosing a dot or a kit type changes the jersey picture, and the **Open in Studio** button then opens that product page.
 - The jersey picture is the back image of the product, following **Back image of the shirt** in Theme settings > Jersey kit. A product without a back image shows its front image with no print on it.
 - Before the visitor types anything, the panel shows "Your name" and "10". Once a name or number is saved, it shows those on the jersey, and the kit last used in the Studio opens first if it is one of the panel products.
 - In **Products with a light print**, choose the dark jerseys. The name and number are printed light on them, and dark on every other jersey.
