@@ -256,6 +256,23 @@ The saved print is a preview aid only. The name and number of an order are the o
 
 **Advanced**: Show advanced settings, Maximum name length, Maximum number length, Name lettering, Allow any print color.
 
+## Product information blocks
+
+Four blocks hold the product information, one of each:
+
+| Block | What it shows |
+| --- | --- |
+| Price | The total for the current selection, the price breakdown (when **Show price breakdown** is on) and the price notes: printing note, unit price, taxes and shipping policy. |
+| Quantity selector | The quantity stepper for a single jersey. It is hidden in squad order mode. |
+| Description | The description of the selected model's product, below the form. |
+| Vendor | The vendor of the selected model's product, above the heading. |
+
+The `jersey` template and the section preset include Price, Quantity selector and Description. Add Vendor from the block list when you want it.
+
+Order: when Quantity selector is placed before Price in the block list, the stepper sits above the selection summary and the price sits above the button. Description, app blocks and Custom Liquid follow the block order below the form.
+
+Removing a block hides that part only. Without a Price block the sticky add to bag bar still shows the price; without a Quantity selector each add to bag adds one jersey (or the product's minimum quantity).
+
 The section also accepts app blocks and a **Custom Liquid** block, rendered below the form.
 
 ## Setup checklist

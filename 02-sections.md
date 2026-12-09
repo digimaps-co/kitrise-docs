@@ -186,7 +186,7 @@ Under Show advanced settings, **Use theme media radius** uses the Media corner r
 A personalizer for sports jerseys: name, number or player, print color and live preview.
 
 - Templates: Any template. Not available in header or footer section groups.
-- Blocks: Jersey model (up to 15), Print color (up to 8), Player (up to 20), App blocks, Custom Liquid, up to 50 in total
+- Blocks: Jersey model (up to 15), Print color (up to 8), Player (up to 20), Price, Quantity selector, Description, Vendor (one of each), App blocks, Custom Liquid, up to 50 in total
 - Key settings: Printing pricing, Allow name only, Allow name and number, Allow player selection, Allow squad orders
 
 ## Kit builder
