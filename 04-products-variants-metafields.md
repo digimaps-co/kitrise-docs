@@ -79,6 +79,8 @@ Notes on how order works:
 
 **Layout:** Gallery position (Left, Right, Above product information), Product details placement, Desktop gallery (Classic thumbnails, One image carousel, Two-column grid, First image full width, then pairs, Gentle continuous flow), Mobile gallery (One image carousel, Two image carousel, One image per row, Gentle continuous flow), Enable image autoplay, Flow speed (shown only when Enable image autoplay is on), Show denomination card design (gift cards only), Use global product image fit, Image fit, Use global product media radius, Image corner radius, Image ratio (Square, Portrait, Landscape), Enable sticky details.
 
+On phones the gallery frame is 10:9 for every Image ratio, so the price and the options stay in the first screen. A photo much taller than that frame (2:3 or 3:4, for example) is shown whole on the frame color instead of being cropped.
+
 **Content:** Show breadcrumb navigation, Show compact sticky cart bar.
 
 **Appearance:** Color palette, Top spacing, Bottom spacing.

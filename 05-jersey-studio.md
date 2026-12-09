@@ -21,7 +21,7 @@ Jersey Studio lets a shopper pick a jersey, add a name, number or player, choose
 
 Products on the `jersey` template are also detected by product cards. Where cards show quick view, these products show a **Customize** link instead, which opens the product page.
 
-The template contains these sections, in order: Jersey customizer, FAQ ("Your jersey, explained."), a products section ("Find your team colors.") and related products.
+The template contains these sections, in order: Jersey customizer, a products section ("Find your team colors."), complementary products and related products.
 
 ## 2. Set up the variants
 
@@ -270,4 +270,4 @@ The section also accepts app blocks and a **Custom Liquid** block, rendered belo
 - Name and number are printed from the text the shopper enters. The preview is a guide, not a production proof; the preview note tells shoppers that final print placement and colors may vary slightly.
 - The preview needs JavaScript. Without it, shoppers can order the plain jersey only.
 - A product used as a jersey model can have up to 250 variants in the customizer. Shopify gives a section the first 250 variants of a product, so on a product with more, the combinations after the 250th are not offered. Keep model products at 250 variants or fewer, for example by splitting colors into separate products and model blocks.
-- A squad order holds up to 30 players. For larger teams, direct shoppers to your contact page. The default FAQ says to contact you for team orders.
+- A squad order holds up to 30 players. For larger teams, direct shoppers to your contact page.
