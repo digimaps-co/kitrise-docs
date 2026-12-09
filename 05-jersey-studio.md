@@ -186,7 +186,7 @@ When a print mode is selected, the theme compares the model swatch color to the 
 - The form always shows a quantity field. On a product page the section also shows accelerated checkout (**Show accelerated checkout**, shown for plain jerseys only) and local pickup (**Show local pickup availability**).
 - A model product description is shown under the price for the selected model.
 - If the selected product has subscription (selling plan) options, a **Purchase option** field appears and the chosen plan is sent with the order.
-- On a product page, the address follows the selected variant (`?variant=`), so a shopper can share a link to a specific jersey and size.
+- On a product page, the address follows the selected variant (`?variant=`) of that page's own product, so a shopper can share a link to a specific jersey and size. When the shopper switches to another model, which is a different product, the address stays on the page product and the variant parameter is removed; the shared link then opens the page product.
 
 ## Jersey stage on product cards
 
@@ -269,4 +269,5 @@ The section also accepts app blocks and a **Custom Liquid** block, rendered belo
 
 - Name and number are printed from the text the shopper enters. The preview is a guide, not a production proof; the preview note tells shoppers that final print placement and colors may vary slightly.
 - The preview needs JavaScript. Without it, shoppers can order the plain jersey only.
+- A product used as a jersey model can have up to 250 variants in the customizer. Shopify gives a section the first 250 variants of a product, so on a product with more, the combinations after the 250th are not offered. Keep model products at 250 variants or fewer, for example by splitting colors into separate products and model blocks.
 - A squad order holds up to 30 players. For larger teams, direct shoppers to your contact page. The default FAQ says to contact you for team orders.
