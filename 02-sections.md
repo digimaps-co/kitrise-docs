@@ -199,6 +199,10 @@ Lets shoppers pick a set number of products and add them to the cart together.
 
 Sold-out products are not counted as selectable, and automatic product selection skips them. In the theme editor, a note appears when fewer than two products can be selected.
 
+A product that is sold only with a subscription (selling plan) cannot be selected here. Its card shows a **View product** link, so the shopper picks the plan on the product page.
+
+The section has the anchor `#kit-builder`. A link to `/#kit-builder` opens the home page at the Kit builder; the promo card in the default collection template uses it.
+
 ## Kit hero
 
 A hero that shows the back of a jersey with a live name and number print. Visitors type their own name and number and watch the print change. The home page opens with this section.
@@ -334,6 +338,8 @@ A product kit: an image beside a short list of products.
 - Templates: Any template. Not available in header or footer section groups.
 - Blocks: Product (up to 4)
 - Key settings: Layout, Image position, Image ratio, Note
+
+A product that is sold only with a subscription (selling plan) is not added with the kit. Its row shows a **View product** link instead of a variant picker.
 
 ## Related products
 
