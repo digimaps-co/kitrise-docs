@@ -4,7 +4,9 @@ title: Jersey Studio
 
 # Jersey Studio
 
-Jersey Studio lets a shopper pick a jersey, add a name, number or player, choose a print color and see a live preview before adding to the cart. It is the **Jersey customizer** section of Kitrise by digimaps.co. The theme ships with the `product.jersey` template and a `page.jersey-studio` template that both use it.
+Jersey Studio lets a shopper pick a jersey, add a name, number or player, choose a print color and see a live preview before adding to the cart. It is the **Jersey customizer** section of Kitrise by digimaps.co. The theme ships with the `product.jersey` template, which uses it. The `page.jersey-studio` template is a landing page for your Studio range: a hero, a product list for your jersey models, three steps and an FAQ. Pick your jersey products in its product list so shoppers open a model from there.
+
+You can also add the Jersey customizer section to any page from the section list. Add one **Model** block per jersey product and pick the product in each block. A Model block with no product selected is filled from the store catalog (products in stock, gift cards left out), so the section is never empty while you set it up.
 
 ## What you need before you start
 

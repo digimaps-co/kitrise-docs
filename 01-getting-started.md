@@ -16,7 +16,7 @@ Kitrise 1.0.0 by digimaps.co is a Shopify Online Store 2.0 theme. This page cove
 
 A clean install has the theme layout and sections, but no store content.
 
-- No products, collections, blog posts, pages, images or videos are preselected in any template. Sections that need them stay empty until you pick them.
+- No products, collections, blog posts, pages, images or videos are preselected in any template. Sections that need them stay empty until you pick them. Two sections fill themselves from the store catalog while nothing is picked, so you can see them working: the Kit builder, and the Jersey customizer when it is added to a page.
 - The templates carry placeholder text only (headings, button labels, captions). Replace it with your own copy.
 - The header uses the menu handle `main-menu` for **Main menu** and **Search shortcuts**. The footer ships with three **Footer menu** blocks: Shop uses `main-menu`, Support uses `footer`, and About has no menu selected. If your store has no menu with those handles, create them under **Content > Menus**, or pick another menu in the section settings.
 
