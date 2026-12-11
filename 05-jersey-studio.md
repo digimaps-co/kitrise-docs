@@ -13,7 +13,8 @@ You can also add the Jersey customizer section to any page from the section list
 - One Shopify product per jersey model and category (Men, Women, Kids).
 - On each product, a **Personalization** option with four values: `Plain`, `Name only`, `Name + number`, `Player`. Printing is charged through the variant price of these values.
 - A **Size** option (the theme also reads a `Beden` option as size).
-- Front images for each model. Back images are optional but needed for the back preview.
+- Front images for each model. Back images are optional but needed for the back print preview.
+- Optional for kits: the product metafields `custom.kit_shorts` and `custom.kit_socks` (type **Product**, `product_reference`, one product each) and `custom.sibling_products` (type **List of products**, `list.product_reference`) for color siblings. See Products, variants and metafields.
 
 ## 1. Assign the template
 
@@ -23,7 +24,7 @@ You can also add the Jersey customizer section to any page from the section list
 
 Products on the `jersey` template are also detected by product cards. Where cards show quick view, these products show a **Customize** link instead, which opens the product page.
 
-The template contains these sections, in order: Jersey customizer, a products section ("Find your team colors."), complementary products and related products.
+The theme also ships `product.training`, a standard product template (it uses the regular Product information section, not the customizer), so training wear does not need the `jersey` template. The template contains these sections, in order: Jersey customizer, a products section ("Find your team colors."), complementary products and related products.
 
 ## 2. Set up the variants
 
@@ -49,7 +50,7 @@ How it works:
 - A legacy option named `Patch`, `Badge`, `Arma` or `Rozet` is supported. Only the variants whose value is "No patch", "None" and similar are used. When no variant of the product has such a value, the option is shown as a normal option.
 - Other options (for example a second color option) appear under the size step.
 
-Sizes come from the real product variants. Sizes and other option values are shown as buttons, and colors as a swatch with the color name. The steps are identified by their titles (for example "Find your fit" and "Make it yours"), not by numbers. Set **Size guide page** (a page opened in a dialog) or **Size guide link** to show a "Size guide" link in the size step.
+Sizes come from the real product variants. Sizes and other option values are shown as buttons, and colors as a swatch with the color name. The steps are identified by their titles (for example "Find your fit" and "Make it yours"), not by numbers. Set **Size guide page** (a page you created under **Online Store > Pages**, for example with the handle `size-guide`, opened in a dialog) to show a "Size guide" link in the size step. When the section has no page chosen, it uses **Size guide page** in Theme settings > **Product cards**, the same page the Quick View uses. With neither set, no link is shown.
 
 ## 3. Add jersey model blocks
 
@@ -76,11 +77,13 @@ The shopper chooses a category first (Men, Women, Kids), then a model in that ca
 
 Add **Print color** blocks (up to 8) with a **Color name** and **Color**. The first one is selected when the model's suggested print color does not match a block. The color name is saved on the order. If there are no color blocks, a single White option is used.
 
-Turn on **Allow any print color** (under Show advanced settings on the section) to add a free color picker. Use it only if your print service supports any color.
+Turn on **Allow any print color** (in the **Advanced** group of the section) to add a free color picker. Use it only if your print service supports any color.
 
 Print colors are disabled while the shopper has "No personalization" selected.
 
 ## 5. Add player blocks
+
+Player blocks are optional. The shipped `product.jersey.json` does not include sample Player blocks, so a clean install never exposes placeholder players as orderable options. With no Player block the storefront hides the **Choose a player** mode automatically, while the theme editor displays a setup note when **Allow player selection** is on.
 
 Add **Player** blocks (up to 20) with **Player name**, **Shirt number** and **Show for** (All categories, Men, Women, Kids). The name must fit within **Maximum name length** and the number must be digits within **Maximum number length**. Players that break these rules, and players set to another category, are left out of the list. The shopper sees them as "name · number" in a Player menu and the selected name and number print on the back.
 
@@ -95,7 +98,7 @@ The "Make it yours" step offers up to four modes. Each can be hidden with the ch
 | Name and number | Name and Number (both required) | Name + number |
 | Choose a player | Player menu (required) | Player |
 
-Limits and formatting (under **Show advanced settings** on the section):
+Limits and formatting (in the **Advanced** group of the section):
 
 - **Maximum name length**: 6 to 24, default 14.
 - **Maximum number length**: 1 to 3 digits, default 2. Only digits are accepted.
@@ -173,7 +176,7 @@ Squad lines carry the same properties as single shirts, except `Player`, plus th
 - **Classic print font** (default Libre Baskerville) is used by Classic.
 - Clean uses the theme body font.
 
-Both fonts are font pickers in Theme settings > **Jersey kit**, so the customizer and the cart preview use the same fonts. Fine tune placement with **Name size adjustment** and **Number size adjustment** (50 to 160 percent) and **Name vertical adjustment** and **Number vertical adjustment** (minus 10 to 10 percent; negative moves up). Model blocks set the base size and position.
+Both fonts are font pickers in Theme settings > **Jersey kit**, so the customizer and the cart preview use the same fonts. Name and number size and position are set per model, in each Jersey model block (see "Add jersey model blocks").
 
 ## Contrast warning
 
@@ -181,7 +184,7 @@ When a print mode is selected, the theme compares the model swatch color to the 
 
 ## Preview and galleries
 
-- **Live preview** shows front and back views. The Back button is disabled for models without a back image, and a note explains that personalization still appears in the order summary.
+- **Live preview** has a **Front** / **Back** switch and opens on the front. The name and number print is drawn on the back view only, so switch to **Back** to see it. With no name or number typed, the back shows a faint sample print. The Back button is disabled for models without a back image, and a note explains that personalization still appears in the order summary.
 - **Allow enlarged preview** adds an enlarge button with a dialog.
 - On a product page, the product media gallery sits below the builder when **Show product gallery below the builder** is on, and follows the selected model. The gallery shows the product media the live preview does not: a model block gets its own gallery when its product has more than two media items or any video or 3D model, and only the selected model's gallery is shown. A product with just the front and back photos gets no gallery, because the preview already shows both. The setting is on by default in the section and in the theme's `product.jersey` template. The help text reads: "Gallery under the builder with the product media the live preview does not show: extra photos, videos and 3D models. A model without such media gets no gallery."
 - When **Use as the page heading** is on, a price line appears under the product title on a product page. It reads "From" followed by the lowest variant price when the variants have different prices, and shows the price alone when they all cost the same. It updates when the shopper changes the model.
@@ -224,12 +227,12 @@ Kit lines in the cart also show the product type as a kit tag above the title (s
 
 ## Saved name and number
 
-When a shopper types a name or a number in the Jersey customizer (single shirt, not a squad row) or in the **Kit hero**, the theme saves them in that shopper's own browser. Nothing is sent to your store. Clearing both fields removes the saved print. Other parts of the theme read it, so the print follows the shopper around the store:
+When a shopper types a name or a number in the Jersey customizer (single shirt, not a squad row) or in the **Kit hero**, the theme keeps them as a draft for the current browser tab only (`sessionStorage`, key `kitrise:jersey-draft`). Nothing is sent to your store. The draft is deleted when the shopper closes the tab, and clearing both fields removes it sooner. Other parts of the theme read it, so the print follows the shopper around the store:
 
 - The header kit chip shows it, for example "ROSSI · 10" (see "Kit chip and Design your kit panel" in Sections).
 - The header Design your kit panel draws it on the jersey back view.
-- The Jersey customizer opens with it on the jersey it was made for: after a reload, or when the shopper comes back to that jersey, the name and number are filled in and the back view shows. Another jersey opened from a collection or from search starts plain, at its listed price. The chip link, the panel's **Open in Studio** button and the **Kit hero** button carry the print in the link, so they open the customizer with the print on any jersey, also when the browser cannot save it.
-- A shopper who then chooses **Plain** keeps Plain after a reload. A shopper who changes the name in the customizer keeps the new name.
+- The Jersey customizer keeps the draft for the jersey it was made for. After a reload, or when the shopper returns to that jersey by its clean product URL, the customizer does not switch to a paid print mode (**Name only** or **Name and number**) by itself: it opens as it would without a draft, at the plain price. When the shopper chooses **Name only** or **Name and number**, the saved name and number fill the fields, and the number is kept when the shopper switches between these modes. Another jersey opened from a collection or from search starts plain, at its listed price. The chip link, the panel's **Open in Studio** button and the **Kit hero** button carry the print in the link, so they open the customizer with the print already applied on any jersey, also when the browser cannot save it.
+- A shopper who chooses **Plain** keeps Plain after a reload. A shopper who changes the name in the customizer keeps the new name.
 - In the Kit hero, pressing Enter in the name or number field opens the Studio, the same as the button.
 - The **Complete the kit** list on a personalizable jersey draws it in the small back preview.
 - The **Kit hero** in Center stage opens with it and restores the kit that was used.
@@ -238,15 +241,13 @@ The saved print is a preview aid only. The name and number of an order are the o
 
 ## Section settings reference
 
-**Layout**: Layout (Preview on the left, Preview on the right, Stacked), Show product gallery below the builder. The section follows the **Page width** in Theme settings > **Layout**.
+**Layout**: Layout (Preview on the left, Preview on the right, Stacked), Show product gallery below the builder, Allow enlarged preview. The section follows the **Page width** in Theme settings > **Layout**.
 
 **Content**: Subheading, Heading, Use as the page heading (use only for the main section on a page; product pages use the product title), Description, Name placeholder, Number placeholder.
 
-**Printing and pricing**: Printing pricing, Show price beside each printing option, Show jersey and printing breakdown, Allow name only, Allow name and number, Allow player selection, the five option name and value fields, Size option name, Price note, Size guide page, Size guide link.
+**Printing and pricing**: Printing pricing, Show price beside each printing option, Show jersey and printing breakdown, Allow name only, Allow name and number, Allow player selection, the five option name and value fields, Size option name, Price note, Size guide page (falls back to Theme settings > Product cards > Size guide page).
 
-**Appearance**: Color palette (Light, Soft, Dark, Accent, Brand colors), Preview background, Preview text color, Use theme media radius (on by default; uses **Media corner radius** from Theme settings > **Shapes**), Corner radius (0 to 24 px, default 2, shown when Use theme media radius is off), Print style.
-
-**Print typography and placement**: Name and Number size and vertical adjustments, Allow enlarged preview, Top spacing, Bottom spacing.
+**Appearance**: Color palette (Light, Soft, Dark, Accent, Brand colors), Preview background, Preview text color, Print style, Top spacing, Bottom spacing.
 
 **Buying options**: Show accelerated checkout, Show local pickup availability.
 
@@ -254,7 +255,7 @@ The saved print is a preview aid only. The name and number of an order are the o
 
 **Squad order**: Allow squad orders, Maximum players per squad order.
 
-**Advanced**: Show advanced settings, Maximum name length, Maximum number length, Name lettering, Allow any print color.
+**Advanced**: Maximum name length, Maximum number length, Name lettering, Allow any print color.
 
 ## Product information blocks
 
@@ -288,5 +289,6 @@ The section also accepts app blocks and a **Custom Liquid** block, rendered belo
 
 - Name and number are printed from the text the shopper enters. The preview is a guide, not a production proof; the preview note tells shoppers that final print placement and colors may vary slightly.
 - The preview needs JavaScript. Without it, shoppers can order the plain jersey only.
+- Variant limits differ by feature. **Jersey Studio** reads up to 250 variants per model product (see the next point). **Complete the kit** leaves out a shorts or socks product with more than 100 variants. **Kit builder** and **Product kit** do not add a personalizable jersey directly: they show a link to its product page, where the Studio handles personalization.
 - A product used as a jersey model can have up to 250 variants in the customizer. Shopify gives a section the first 250 variants of a product, so on a product with more, the combinations after the 250th are not offered. Keep model products at 250 variants or fewer, for example by splitting colors into separate products and model blocks.
 - A squad order holds up to 30 players. For larger teams, direct shoppers to your contact page.

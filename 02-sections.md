@@ -81,6 +81,8 @@ Product grids with tabs, one tab per collection or hand-picked product list.
 - Blocks: Collection tab (up to 6)
 - Key settings: Style, Products per tab, Desktop layout, Show quick view
 
+While no tab has a collection or product list, the storefront shows only the first tab, filled with the all-products collection and keeping the tab's own label. The theme editor shows all tabs with a placeholder instead, so the two views differ until you pick sources. See "What a clean install looks like" in Getting started.
+
 ## Contact form
 
 A contact form with optional phone, topic and order number fields.
@@ -199,7 +201,7 @@ Lets shoppers pick a set number of products and add them to the cart together.
 
 Sold-out products are not counted as selectable, and automatic product selection skips them. In the theme editor, a note appears when fewer than two products can be selected.
 
-A product that is sold only with a subscription (selling plan) cannot be selected here. Its card shows a **View product** link, so the shopper picks the plan on the product page.
+A product that is sold only with a subscription (selling plan) cannot be selected here. Its card shows a **View product** link, so the shopper picks the plan on the product page. A digital gift card is handled the same way: it is not added directly, so the recipient form cannot be skipped. Its card shows a **View product** link to the product page.
 
 The section has the anchor `#kit-builder`. A link to `/#kit-builder` opens the home page at the Kit builder; the promo card in the default collection template uses it.
 
@@ -242,9 +244,9 @@ With no Kit blocks, Center stage shows one jersey, taken from **Jersey product**
 
 **Primary button link** works as in Split with one difference. When it is empty, the button opens the product page of the active kit and follows the visitor's choice. When it is filled, the button always opens that link.
 
-The name and number a visitor types are remembered in their browser. The Jersey customizer, the header kit chip and the Design your kit panel use the same saved print (see "Saved name and number" in Jersey Studio).
+The name and number a visitor types are kept as a draft for the current browser tab only and are deleted when the tab is closed. Returning to a jersey by its clean product URL, or reloading it, does not turn on a paid print mode by itself: the saved name and number fill the fields once the visitor chooses **Name only** or **Name and number**. The Jersey customizer, the header kit chip and the Design your kit panel use the same saved print (see "Saved name and number" in Jersey Studio).
 
-On the home page this section is the first one, in place of the former Image banner and full Kit builder. The theme ships with **Center stage** and five Kit blocks (Classic, Stripe, Vanguard, Shadow and Velocity). Pick your own jersey product in each Kit block, and delete the blocks you do not need, before you publish.
+On the home page this section is the first of seven, in this order: Kit hero, Media collections, Collection tabs, Image comparison, Kit builder, Blog posts and Icon benefits. The Kit builder is a separate section lower on the page and works on its own. The theme ships with **Center stage** and five Kit blocks (Classic, Stripe, Vanguard, Shadow and Velocity). Pick your own jersey product in each Kit block, and delete the blocks you do not need, before you publish.
 
 ## Lifestyle showcase
 
@@ -339,7 +341,7 @@ A product kit: an image beside a short list of products.
 - Blocks: Product (up to 4)
 - Key settings: Layout, Image position, Image ratio, Note
 
-A product that is sold only with a subscription (selling plan) is not added with the kit. Its row shows a **View product** link instead of a variant picker.
+A product that is sold only with a subscription (selling plan) is not added with the kit. Its row shows a **View product** link instead of a variant picker. A gift card is treated the same way, so the recipient form is never skipped.
 
 ## Related products
 

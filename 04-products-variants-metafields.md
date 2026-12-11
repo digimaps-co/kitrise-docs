@@ -10,7 +10,7 @@ All labels below are the exact names shown in the theme editor.
 
 ## 1. Product page blocks
 
-The product page template is `templates/product.json`. It holds two sections:
+The default product page template is `templates/product.json`. The theme also ships `product.training` (a second standard template, for example for training wear), `product.gallery`, `product.gift-card` and `product.jersey` (see Jersey Studio). Every standard template is edited the same way as described here. `product.json` holds two sections:
 
 1. **Product information** (the main section). All the blocks below live here.
 2. **Related products**, placed after it.
@@ -39,6 +39,14 @@ The product page template is `templates/product.json`. It holds two sections:
 | Custom Liquid | any | Your own Liquid code. |
 
 Blocks Product features, Complete the kit, Text note and Collapsible information also have **Visibility** (All products / collections, or Selected collections only) and **Show for collections**. With Selected collections only, the block is hidden when no collection is selected. On the Buy buttons block, the same two settings control only where the size guide link shows. When the product has a Variant picker block and a size option with more than one value (an option named Size), the size guide link shows beside the size label instead of under the buy buttons.
+
+### Size guide
+
+The size guide link needs a page. First create the page in Shopify admin under **Online Store > Pages** (for example "Size guide" with the handle `size-guide`) and fill it with your size chart. Then open the **Buy buttons** block and choose that page in **Size guide page**. With no page chosen, no size guide link shows. The link opens the page in a dialog.
+
+- **Visibility** is **All products and collections** by default. Choose **Selected collections only** and pick collections in **Show for collections** to limit the guide to those collections. An empty selection hides the guide.
+- The size guide is never shown for gift cards.
+- On Jersey Studio, the **Size guide page** setting of the section does the same. When it is empty, Jersey Studio uses the global **Size guide page** in Theme settings > **Product cards** (`size_guide_page`, also used by Quick View; see "Size guide page" in Colors and typography and Jersey Studio).
 
 ### Kit specs and Studio link blocks
 
@@ -144,8 +152,10 @@ Use this when each color is its own product (for example "Jacket Forest" and "Ja
 
 1. Shopify admin > Settings > Custom data > Products > **Add definition**.
 2. Name: `Sibling products`. Namespace and key: `custom.sibling_products`.
-3. Type: **Product**, with **List of products** turned on.
+3. Type: **Product**, with **List of products** turned on. In Shopify this is the type `list.product_reference`.
 4. Save.
+
+Full identifier: namespace `custom`, key `sibling_products`, so `custom.sibling_products`.
 
 ### Fill it
 
@@ -237,14 +247,22 @@ Kit-only settings (they show when the layout is the kit list):
 - **Matching shorts** and **Socks**: one product each.
 - **Studio link**: used on personalizable jerseys only. Leave it empty to use the product page for Studio products, otherwise the Jersey Studio page.
 
-Per product, you can also fill the product metafields `custom.kit_shorts` and `custom.kit_socks` (type **Product**, one product each; create the definitions under Settings > Custom data > Products). A filled metafield wins over **Matching shorts** and **Socks**, so each jersey can have its own shorts and socks. If neither the block nor the metafield gives a shorts or socks product, the block shows the normal product carousel instead.
+Per product, you can also fill two product metafields. Create the definitions under Settings > Custom data > Products > **Add definition**:
+
+| Name | Namespace and key | Type |
+| --- | --- | --- |
+| Kit shorts | `custom.kit_shorts` | **Product** (`product_reference`), one product |
+| Kit socks | `custom.kit_socks` | **Product** (`product_reference`), one product |
+
+Use the **Product** type without **List of products**. A list type is not read for these two. A filled metafield wins over **Matching shorts** and **Socks**, so each jersey can have its own shorts and socks. If neither the block nor the metafield gives a shorts or socks product, the block shows the normal product carousel instead.
 
 How the list works:
 
 - It has up to three rows: **This jersey** (**This item** for other products), **Matching shorts** and **Socks**. Each row shows a photo, the name with a link to the product, the price and one button per size.
 - The first row follows the size chosen in the main Variant picker. For shorts and socks, the same size is preselected when it is in stock, otherwise the first size in stock. The shopper can change the size of any row. The price and photo of the row follow the chosen size.
 - A sold-out size is disabled. A product with no size options (only the default variant) shows no size buttons.
-- The shorts or socks row is left out when the product is sold out, is the current product, needs a selling plan, has more than 100 variants, is a personalizable jersey (jersey template or tag `custom-jersey`), or is excluded from recommendations (see "Excluding products from recommendations"). When no shorts or socks row remains, the carousel is shown.
+- The shorts or socks row is left out when the product is sold out, is the current product, needs a selling plan, has more than 100 variants, is a gift card, is a personalizable jersey (jersey template or tag `custom-jersey`), or is excluded from recommendations (see "Excluding products from recommendations"). A gift card is never added with the kit, so the recipient form cannot be skipped. When no shorts or socks row remains, the carousel is shown.
+- A shorts or socks product whose other options (for example color or material) have more than one value cannot be fixed by the size alone. The theme never adds a hidden variant for it. Its row shows a **Choose options** link to the product page instead of size buttons, and the product is not added by the kit button.
 - **Kit total** is the sum of the chosen sizes. **Add kit to bag** stays disabled until every row has an available size. One click adds one of each chosen variant to the cart, and the message "Kit added to your bag." appears under the button.
 - On a personalizable jersey, an **Add name & number** row shows a small back preview with the shopper's saved name and number and a **Personalize in Studio** link. The kit list adds the jersey without a print, so shoppers who want a name or number use that link.
 
