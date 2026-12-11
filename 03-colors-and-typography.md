@@ -34,6 +34,8 @@ The three sale badge colors apply to the sale badges on product cards and on the
 
 **Show second image on hover** (also under Product cards, on by default) swaps a card to the next product image when a shopper hovers over it.
 
+**Size guide page** (`size_guide_page`, Theme settings > **Product cards**) is a page you created under **Online Store > Pages**. The Quick View opens it as the size guide. It is also the fallback for the **Jersey customizer**: a Jersey customizer section with its own **Size guide page** chosen uses that page, and one with none chosen uses this one. Leave it empty to let the Quick View use a page with the handle `size-guide`, if there is one.
+
 ### Product media colors
 
 Theme settings > **Product media**

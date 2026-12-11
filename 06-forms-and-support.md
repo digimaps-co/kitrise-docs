@@ -124,12 +124,12 @@ Customers can leave a note for your team with their order.
 
 **How to get help**
 
-Use the contact form on the [support page](support.html), or email support@digimaps.co. Include:
+Use the contact form on the [support page](support.html), or email support@digimaps.co. The form asks for your first and last name, email, your store URL (for example `https://your-store.myshopify.com`), the theme version, a description of the issue and an optional attachment. It does not ask for a budget, phone number or project type. Include:
 
 - Your store URL
 - The theme version (Theme settings shows `1.0.0` for the first release)
 - What you expected and what happened
-- A screenshot or a screen recording link
+- A screenshot or a screen recording link. The support form accepts attachments up to 10 MB in total (the FormSubmit limit). For a larger screen recording, upload it to Loom, Google Drive or a similar service and paste the link in your message.
 - Collaborator access, if support asks for it
 
 **What support covers**

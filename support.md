@@ -17,15 +17,15 @@ Send a support request with the form below. Replies are sent on business days, w
   <input type="hidden" name="_autoresponse" value="Thanks for contacting Kitrise support. Your request has arrived and a reply will follow within 2 business days.">
   <input type="text" name="_honey" class="support-form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-  <label for="support-name">Name</label>
+  <label for="support-name">First and last name</label>
   <input id="support-name" name="name" type="text" autocomplete="name" required>
 
   <label for="support-email">Email</label>
   <input id="support-email" name="email" type="email" autocomplete="email" required>
 
   <label for="support-store">Store URL</label>
-  <input id="support-store" name="store_url" type="text" inputmode="url" placeholder="your-store.myshopify.com" aria-describedby="support-store-hint">
-  <small id="support-store-hint">The .myshopify.com address of the store that uses Kitrise.</small>
+  <input id="support-store" name="store_url" type="text" inputmode="url" placeholder="https://your-store.myshopify.com" aria-describedby="support-store-hint">
+  <small id="support-store-hint">The full address of the store that uses Kitrise, for example https://your-store.myshopify.com.</small>
 
   <label for="support-version">Theme version</label>
   <input id="support-version" name="theme_version" type="text" placeholder="1.0.0" aria-describedby="support-version-hint">
@@ -36,7 +36,8 @@ Send a support request with the form below. Replies are sent on business days, w
   <small id="support-message-hint">Include the page and the steps that lead to the issue.</small>
 
   <label for="support-file">Screenshot or screen recording (optional)</label>
-  <input id="support-file" name="attachment" type="file" accept="image/png, image/jpeg, image/webp, video/mp4, application/pdf">
+  <input id="support-file" name="attachment" type="file" accept="image/png, image/jpeg, image/webp, video/mp4, application/pdf" aria-describedby="support-file-hint">
+  <small id="support-file-hint">Maximum attachment size: 10 MB in total. For a larger screen recording, upload it to Loom, Google Drive or a similar service and paste the link in your message instead.</small>
 
   <button type="submit">Send request</button>
 </form>

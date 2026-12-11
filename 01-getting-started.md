@@ -16,7 +16,9 @@ Kitrise 1.0.0 by digimaps.co is a Shopify Online Store 2.0 theme. This page cove
 
 A clean install has the theme layout and sections, but no store content.
 
-- No products, collections, blog posts, pages, images or videos are preselected in any template. Sections that need them stay empty until you pick them. Two sections fill themselves from the store catalog while nothing is picked, so you can see them working: the Kit builder, and the Jersey customizer when it is added to a page.
+- No products, collections, blog posts, pages, images or videos are preselected in any template. Sections that need them stay empty until you pick them. Three sections fill themselves from the store catalog while nothing is picked, so you can see them working: the Kit builder, the Jersey customizer when it is added to a page, and the first tab of Collection tabs.
+- **Collection tabs.** While no tab has a collection or product list, the storefront shows only the first tab, filled with your all-products collection (the tab keeps its own label, for example "Home kits"). The other tabs stay hidden until you pick a collection or products in them. The theme editor behaves differently: it shows every tab with a "select a collection" placeholder, so the editor preview and the live store do not match until you pick sources. Pick a collection or products in each tab, or delete the tabs you do not need, before you publish. If the store has no products at all, the section is hidden on the storefront.
+- The Kit builder and the Jersey customizer also pick up catalog products on the storefront while no product is chosen. Choose your own products before you publish.
 - The templates carry placeholder text only (headings, button labels, captions). Replace it with your own copy.
 - The header uses the menu handle `main-menu` for **Main menu** and **Search shortcuts**. The footer ships with three **Footer menu** blocks: Shop uses `main-menu`, Support uses `footer`, and About has no menu selected. If your store has no menu with those handles, create them under **Content > Menus**, or pick another menu in the section settings.
 
@@ -51,7 +53,7 @@ Open the page type in the theme editor preview selector.
 | `index` | Home page | See step 6 |
 | `collection`, `collection.sport` | Collection pages | Collection page |
 | `list-collections` | All collections | Collection index |
-| `product`, `product.gallery`, `product.gift-card`, `product.jersey` | Product pages | Product information (Jersey customizer on `product.jersey`) |
+| `product`, `product.gallery`, `product.gift-card`, `product.jersey`, `product.training` | Product pages | Product information (Jersey customizer on `product.jersey`) |
 | `cart` | Cart page | Cart |
 | `search` | Search results | Search results |
 | `blog`, `article` | Blog and posts | Blog listing, Blog article |
