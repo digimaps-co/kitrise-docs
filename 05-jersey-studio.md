@@ -263,7 +263,7 @@ Four blocks hold the product information, one of each:
 
 | Block | What it shows |
 | --- | --- |
-| Price | The total for the current selection, the price breakdown (when **Show price breakdown** is on) and the price notes: printing note, unit price, taxes and shipping policy. |
+| Price | The total for the current selection, the price breakdown (when **Show jersey and printing breakdown** is on) and the price notes: printing note, unit price, taxes and shipping policy. |
 | Quantity selector | The quantity stepper for a single jersey. It is hidden in squad order mode. |
 | Description | The description of the selected model's product, below the form. |
 | Vendor | The vendor of the selected model's product, above the heading. |
