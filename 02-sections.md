@@ -50,6 +50,8 @@ A set of collection cards chosen by the merchant.
 
 Each card can link to a collection or to a custom link, so this section also covers a grid of category cards.
 
+**Show subcollection links** (off by default) lists up to three links under each card. The links come from **Menu for subcollection links** (default: main menu): the section looks for the top-level menu item that links to the same collection and shows its child links. When the menu has no matching item, or the item has no child links, the card shows no links. The **Collection index** section on the collections list page has the same two settings.
+
 ## Collection page
 
 The main product grid of the collection template, with filters, sorting and optional banner blocks.
@@ -71,7 +73,7 @@ A **Kit card** block adds a "Build the full kit" card between the products. Only
 - **Position in the product list** (1 to 24, default 5): the card takes this place in the grid. When the list is shorter than the position, the card moves to the end.
 - **Desktop width**: **1 column** (default) or **2 columns**.
 - **Kit images** group: **Shirt image** and **Shirt product**, **Shorts image** and **Shorts product**, **Socks image** and **Socks product**. For each piece, choose an image or a product. An image wins over a product, and a product shows its featured image. With no image or product at all, the card shows text only.
-- **Text** group: **Subheading** (default "Kit builder"), **Heading** (default "Build the full kit"), **Text** (default "Shirt, shorts and socks in one order.") and **Button label** (default "Build your kit"). The button shows only when both **Button label** and **Button link** are filled.
+- **Text** group: **Subheading** (default "Kit builder"), **Heading** (default "Build the full kit"), **Text** (default "Describe what customers can combine.") and **Button label** (default "Build your kit"). The button shows only when both **Button label** and **Button link** are filled.
 
 ## Collection tabs
 
@@ -132,7 +134,7 @@ Frequently asked questions as an accordion.
 One product shown with its gallery and buy box, placed on any page.
 
 - Templates: Any template. Not available in header or footer section groups.
-- Blocks: App blocks, Product heading, Price, Product options and purchase (classic), Product features, Complete the kit, Description, Text note, Collapsible information, Custom Liquid
+- Blocks: App blocks, Product heading, Price, Classic purchase options, Product features, Complete the kit, Description, Text note, Collapsible information, Custom Liquid
 - Key settings: Product, Gallery position, Desktop gallery, Enable sticky details
 
 Until a product is selected the section does not show on the storefront. The theme editor shows a placeholder with a sample price so you can place it. Under **Advanced**, **Show denomination card design** works as in the Product information section (see "Denomination card preview" in Products, variants and metafields).
@@ -217,7 +219,7 @@ Pick a product in **Jersey product**. The product must use the jersey template a
 
 **Sample name** (up to 12 characters) and **Sample number** (up to 2 characters) set the print shown before a visitor types anything. Leave them empty to use the defaults, "YOUR NAME" and "10". **Print color** and **Print style** (**Athletic**, **Classic** or **Clean**) set how the print looks. With **Show name and number form** on (the default), a **Name** and a **Number** field appear in the hero and the print updates as the visitor types. The form needs JavaScript and a jersey with a back image. Without them the sample print stays and the form is hidden.
 
-The **Content** group holds **Eyebrow**, **Heading**, **Use as the page heading** (turn it on for the first section of the page only), **Text**, **Primary button label** (default "Go to the Studio"), **Primary button link**, **Secondary link label** and **Secondary link**. When **Primary button link** is empty, the primary button opens the product page of the jersey chosen in **Jersey product**, where the full Studio is. If no jersey is chosen either, the primary button is not shown. The secondary link needs both its label and its link.
+The **Content** group holds **Subheading**, **Heading**, **Use as the page heading** (turn it on for the first section of the page only), **Text**, **Primary button label** (default "Go to the Studio"), **Primary button link**, **Secondary link label** and **Secondary link**. When **Primary button link** is empty, the primary button opens the product page of the jersey chosen in **Jersey product**, where the full Studio is. If no jersey is chosen either, the primary button is not shown. The secondary link needs both its label and its link.
 
 The **Appearance** group holds **Layout** (**Split** or **Center stage**; default Split), **Color palette** (Light, Soft, Dark, Accent or Brand colors; default Dark), **Jersey position** (**Right** or **Center**), **Show media panel**, **Minimum height** (520 to 900 px, default 720), **Heading size** (80 to 280 px, default 168) and **Heading size on mobile** (32 to 96 px, default 52). **Show media panel** (on by default) fills the jersey side with a light panel that matches a jersey photo on a light backdrop. Turn it off when the back image has a transparent background, so the jersey sits straight on the hero color.
 
@@ -266,26 +268,26 @@ A row of logos, as a grid or a carousel.
 
 ## Match card
 
-A matchday card with two jerseys facing each other, a large VS between them and a countdown to kick-off.
+A matchday card with two jerseys facing each other, a large VS between them and a countdown to kickoff.
 
 - Templates: Any template. Not available in header or footer section groups.
 - Blocks: None.
-- Key settings: Home product, Away product, Match date, Kick-off time, Time zone, Color palette
+- Key settings: Home product, Away product, Match date, Kickoff time, Time zone, Color palette
 
-The top strip shows the **Eyebrow** (default "Matchday edition") on the left and the match date on the right. The date is built from **Match date**, **Kick-off time** and **Time zone**, for example "Sat 29 May · 19:45 UTC", so it always agrees with the countdown. Type your own text in **Date label** to replace it.
+The top strip shows the **Subheading** (default "Matchday edition") on the left and the match date on the right. The date is built from **Match date**, **Kickoff time** and **Time zone**, for example "Sat 29 May · 19:45 UTC", so it always agrees with the countdown. Type your own text in **Date label** to replace it.
 
 Each side has its own group. **Home jersey** holds **Home product** and **Home label** (default "Home"). **Away jersey** holds **Away product** and **Away label** (default "Away"). Each jersey shows the featured image of its product. Under it the card shows the product name and a **Shop home kit** or **Shop away kit** link to the product page. Without a product the side shows a placeholder jersey and no link.
 
 The **Match date and countdown** group sets the countdown:
 
 - **Match date** uses the format YYYY-MM-DD (default 2027-06-01).
-- **Kick-off time** is a 24-hour time as HH:MM (default 12:00).
+- **Kickoff time** is a 24-hour time as HH:MM (default 12:00).
 - **Time zone** is a fixed UTC offset (default UTC). It does not change for daylight saving, so pick the offset that applies on the match date.
-- **Label after kick-off** (default "Kick-off") replaces the countdown once the kick-off time has passed.
+- **Label after kickoff** (default "Kickoff") replaces the countdown once the kickoff time has passed.
 
-The countdown shows days, hours, minutes and seconds. It appears only when both **Match date** and **Kick-off time** are filled, and it needs JavaScript. Without JavaScript the strip, jerseys, heading and text stay visible and the digits stay hidden.
+The countdown shows days, hours, minutes and seconds. It appears only when both **Match date** and **Kickoff time** are filled, and it needs JavaScript. Without JavaScript the strip, jerseys, heading and text stay visible and the digits stay hidden.
 
-The **Content** group holds **Heading** (default "More than a game."), **Use as the page heading (H1)** and **Text**. Turn on **Use as the page heading (H1)** when this is the first section of the page, so the page has one H1. Otherwise the heading is an H2. **Color palette** offers **Brand colors** (default), **Light**, **Soft** and **Dark**.
+The **Content** group holds **Heading** (default "Match heading"), **Use as the page heading (H1)** and **Text**. Turn on **Use as the page heading (H1)** when this is the first section of the page, so the page has one H1. Otherwise the heading is an H2. **Color palette** offers **Brand colors** (default), **Light**, **Soft** and **Dark**.
 
 ## Media collections
 
@@ -326,7 +328,7 @@ A comparison table of selected products with feature rows.
 The main product template section: gallery, product info and buy box.
 
 - Templates: Only on the product template.
-- Blocks: App blocks, Product heading, Price, Vendor, Product type, SKU, Variant picker, Quantity selector, Buy buttons, Product options and purchase (classic), Product features, Complete the kit, Description, Text note, Collapsible information, Kit specs, Studio link, Custom Liquid
+- Blocks: App blocks, Product heading, Price, Vendor, Product type, SKU, Variant picker, Quantity selector, Buy buttons, Classic purchase options, Product features, Complete the kit, Description, Text note, Collapsible information, Kit specs, Studio link, Custom Liquid
 - Key settings: Gallery position, Desktop gallery, Show breadcrumb navigation, Show compact sticky cart bar
 
 Add Collapsible information blocks for rows of details such as shipping and returns or materials and care.

@@ -40,8 +40,8 @@ The three sale badge colors apply to the sale badges on product cards and on the
 
 Theme settings > **Product media**
 
-- **Product media background**: a select with Gray (default), White, Ivory and Custom color.
-- **Custom product media color** (default #f4f4f4): used when the background is set to the custom option.
+- **Background**: a select with Gray (default), White, Ivory and Custom color.
+- **Custom color** (default #f4f4f4): used when the background is set to the custom option.
 - **Custom background text** (default #000000): the text color for the custom background. With any other background, the Text color is used.
 
 ## Section palettes
@@ -120,7 +120,7 @@ Theme settings > **Typography**
 | Heading font | Shopify font picker, Barlow Condensed Bold | Font picker for headings. |
 | Heading size | 100 | Percent scale on all heading sizes. |
 | Heading case (`heading_case`) | Uppercase | **Uppercase** or **As typed**. Uppercase sets theme headings in capitals. As typed shows them as you wrote them. |
-| Show section eyebrow numbers (`number_eyebrows`) | Off | Adds a running number (01, 02 and so on) before the small label above each section heading on the page. |
+| Show section numbers (`number_eyebrows`) | Off | Adds a running number (01, 02 and so on) before each section subheading on the page. |
 
 Notes:
 
