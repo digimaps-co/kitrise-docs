@@ -28,7 +28,7 @@ The default product page template is `templates/product.json`. The theme also sh
 | Variant picker | 1 | One option group per product option. |
 | Quantity selector | 1 | Quantity input. |
 | Buy buttons | 1 | Add to bag, accelerated checkout, purchase options (selling plans), gift card recipient form, pickup availability, payment terms, size guide. Settings: **Show accelerated checkout**, **Size guide page**, **Show gift card recipient form**, **Show local pickup availability**. |
-| Product options and purchase (classic) | 1 | Older all-in-one block that combines variant picker, quantity and buy buttons. Use Variant picker, Quantity selector and Buy buttons for new setups. |
+| Classic purchase options | 1 | Older all-in-one block that combines variant picker, quantity and buy buttons. Use Variant picker, Quantity selector and Buy buttons for new setups. |
 | Product features | 1 | Up to three icon, heading and short text items. |
 | Complete the kit | 10 | Recommendation group. See section 8. |
 | Description | 1 | Product description. Settings: **Show description as an accordion**, **Heading**, **Show accordion open by default**. |
@@ -97,7 +97,7 @@ On phones the gallery frame is 10:9 for every Image ratio, so the price and the 
 
 **Enable image autoplay** is off by default. Turn it on and the Gentle continuous flow gallery moves by itself, at the speed set in **Flow speed**, which only shows when this is on. It has no effect on the other gallery layouts. It does not start for visitors who ask their device to reduce motion, or when the product media includes anything other than images.
 
-Theme-wide product image look is set in Theme settings > Product media (Product media background, Product image fit, Enable image blending into background). The gallery corner radius follows **Media corner radius** in Theme settings > **Shapes** while **Use global product media radius** is on. Turn it off to set **Image corner radius** for this section only. The **Featured product** section has the same two settings and **Enable image autoplay**.
+Theme-wide product image look is set in Theme settings > Product media (Background, Image fit, Blend images into background). The gallery corner radius follows **Media corner radius** in Theme settings > **Shapes** while **Use global product media radius** is on. Turn it off to set **Image corner radius** for this section only. The **Featured product** section has the same two settings and **Enable image autoplay**.
 
 ## 2. Variant images
 
