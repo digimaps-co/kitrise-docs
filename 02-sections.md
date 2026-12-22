@@ -287,7 +287,7 @@ The **Match date and countdown** group sets the countdown:
 
 The countdown shows days, hours, minutes and seconds. It appears only when both **Match date** and **Kickoff time** are filled, and it needs JavaScript. Without JavaScript the strip, jerseys, heading and text stay visible and the digits stay hidden.
 
-The **Content** group holds **Heading** (default "More than a game."), **Use as the page heading (H1)** and **Text**. Turn on **Use as the page heading (H1)** when this is the first section of the page, so the page has one H1. Otherwise the heading is an H2. **Color palette** offers **Brand colors** (default), **Light**, **Soft** and **Dark**.
+The **Content** group holds **Heading** (default "Match heading"), **Use as the page heading (H1)** and **Text**. Turn on **Use as the page heading (H1)** when this is the first section of the page, so the page has one H1. Otherwise the heading is an H2. **Color palette** offers **Brand colors** (default), **Light**, **Soft** and **Dark**.
 
 ## Media collections
 
