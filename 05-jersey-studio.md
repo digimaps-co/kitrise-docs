@@ -190,7 +190,7 @@ When a print mode is selected, the theme compares the model swatch color to the 
 - When **Use as the page heading** is on, a price line appears under the product title on a product page. It reads "From" followed by the lowest variant price when the variants have different prices, and shows the price alone when they all cost the same. It updates when the shopper changes the model.
 - The form always shows a quantity field. On a product page the section also shows accelerated checkout (**Show accelerated checkout**, shown for plain jerseys only) and local pickup (**Show local pickup availability**).
 - A model product description is shown under the price for the selected model.
-- If the selected product has subscription (selling plan) options, a **Purchase option** field appears and the chosen plan is sent with the order.
+- If the selected product has subscription (selling plan) options, a **Purchase option** field appears and the chosen plan is sent with the order. When the plan charges part of the price later, the amounts due now and due later appear under the field.
 - On a product page, the address follows the selected variant (`?variant=`) of that page's own product, so a shopper can share a link to a specific jersey and size. When the shopper switches to another model, which is a different product, the address stays on the page product and the variant parameter is removed; the shared link then opens the page product.
 
 ## Jersey stage on product cards

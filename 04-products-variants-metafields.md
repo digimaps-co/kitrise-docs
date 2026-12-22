@@ -204,6 +204,13 @@ The theme prints Shopify's payment terms banner (Shop Pay Installments) inside t
 
 Accelerated checkout buttons use the Buy buttons setting **Show accelerated checkout** (on by default). They show only for available variants, and not on gift card products while **Show gift card recipient form** is on.
 
+### Purchase options with a deposit
+
+Subscription and pre-order apps can add purchase options (selling plans) to a product. When an option charges part of the price later, the theme shows both amounts without any setting:
+
+- Under the purchase option on the product page: `$10.00 due now, $10.00 due later`.
+- In the cart page and the cart drawer: **Due now** and **Due later** rows under the estimated total. When the cart has a discount, one row shows **Due now, before discounts**, and checkout shows the final amount.
+
 ## 8. Complementary and related recommendations (Search & Discovery)
 
 ### Install and configure the app
